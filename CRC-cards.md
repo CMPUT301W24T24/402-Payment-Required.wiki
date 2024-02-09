@@ -1,6 +1,7 @@
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-|   |   |   |
+| Example  | addThing  |  OtherClass |
+|   | deleteThing  |   |
 |   |   |   |
 |   |   |   |
 

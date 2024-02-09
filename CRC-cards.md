@@ -3,3 +3,9 @@
 |   |   |   |
 |   |   |   |
 |   |   |   |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |

@@ -11,6 +11,9 @@
 |   |   |   |
 |   |   |   |
 
-| **Name**  | |
+| **ClassName**  | |
 |-------|-|
 |  **Responsibilities** | **Collaborators**  |
+|---|---|
+|setThing| OtherClass|
+|deleteThing| |

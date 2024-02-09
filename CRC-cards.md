@@ -11,8 +11,6 @@
 |   |   |   |
 |   |   |   |
 
-| Name  | Responsibilities  |  Collaborators |
-|---|---|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| Name  |
+|---|---|
+|  responsibilities | collaborators  |

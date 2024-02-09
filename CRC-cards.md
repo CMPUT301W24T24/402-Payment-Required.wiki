@@ -12,5 +12,5 @@
 |   |   |   |
 
 | Name  |
-|---|---|
+|-------|
 |  responsibilities | collaborators  |

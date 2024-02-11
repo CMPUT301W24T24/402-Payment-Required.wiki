@@ -1,9 +1,11 @@
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| Attendee  |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| Attendee  | Check-in  |  Organizer |
+|   | Upload a profile picture  |   |
+|   | Remove a profile picture  |   |
+|   | Update personal information on your own profile  |   |
+|   | Receive information from event organizers  |   |
+|   | View all details and announcements  |   |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|

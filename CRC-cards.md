@@ -23,17 +23,14 @@
 |   | Create a new event |   |
 |   | Generate a unique promotion QR code linking to the event description and event poster |   |
 |   | Share a generator QR code to other apps for updating information |   |
-
-
-
-
+|   | Enable/disable geolocation tracking  |   |
 
 
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| Event  |   | Organizer  |
-|   |   | Attendee  |
+| Event  | Store QR code for check-in  | Organizer  |
+|   |  Store QR code for event description | Attendee  |
 |   |   |   |
 
 | Name  | Responsibilities  |  Collaborators |

@@ -13,8 +13,8 @@
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| Event  |   |   |
-|   |   |   |
+| Event  |   |Organizer   |
+|   |   | Attendee  |
 |   |   |   |
 
 | Name  | Responsibilities  |  Collaborators |

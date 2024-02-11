@@ -10,3 +10,21 @@
 | Organizer  |   |   |
 |   |   |   |
 |   |   |   |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| Event  |   |   |
+|   |   |   |
+|   |   |   |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |

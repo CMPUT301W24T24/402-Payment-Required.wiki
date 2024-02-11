@@ -24,7 +24,7 @@
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | Event  | Store QR code for check-in  | User  |
-|   |  Store QR code for event description |   |
+|   |  Store QR code for event description | EventList  |
 |   | Contain the event description and/or poster (represent itself)  |   |
 
 | Name  | Responsibilities  |  Collaborators |

@@ -31,7 +31,7 @@
 |---|---|---|
 | Event  | Store QR code for check-in  | Organizer  |
 |   |  Store QR code for event description | Attendee  |
-|   |   |   |
+|   | Contain the event description and/or poster (represent itself)  |   |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|

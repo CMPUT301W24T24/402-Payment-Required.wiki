@@ -6,16 +6,23 @@
 |   | Update personal information on your own profile  |   |
 |   | Receive information from event organizers  |   |
 |   | View all details and announcements  |   |
+|   | Enable/disable geolocation tracking  |   |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| Organizer  |   |   |
-|   |   |   |
-|   |   |   |
+| Organizer  | Create a new event  | Attendee  |
+|   | Generate a unique QR code  |  Event |
+|   | Reuse an existing QR code  |   |
+|   | View attendees who have checked in  |   |
+|   | Send notifications to all attenddes  |   |
+|   | Upload an event poster  |   |
+|   | Reuse an existing QR code  |   |
+|   | T   |   |
+
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| Event  |   |Organizer   |
+| Event  |   | Organizer  |
 |   |   | Attendee  |
 |   |   |   |
 

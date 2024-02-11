@@ -1,7 +1,7 @@
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | Attendee  | Check-in  |  Organizer |
-|   | Upload a profile picture  |   |
+|   | Upload a profile picture  | Event  |
 |   | Remove a profile picture  |   |
 |   | Update personal information on your own profile  |   |
 |   | Receive information from event organizers  |   |

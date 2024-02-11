@@ -23,8 +23,8 @@
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| Event  | Store QR code for check-in  | Organizer  |
-|   |  Store QR code for event description | Attendee  |
+| Event  | Store QR code for check-in  | User  |
+|   |  Store QR code for event description |   |
 |   | Contain the event description and/or poster (represent itself)  |   |
 
 | Name  | Responsibilities  |  Collaborators |
@@ -44,9 +44,9 @@
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| Profile  | Edited by attendee  | Attendee  |
-|   |  Viewed by attendee | Organizer  |
-|   | Viewed by administrator  |  Administrator |
+| Profile  | Edited by attendee  | User  |
+|   |  Viewed by attendee | Administrator  |
+|   | Viewed by administrator  |   |
 |   | Removed by Administrator  |   |
 
 | Name  | Responsibilities  |  Collaborators |

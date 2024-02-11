@@ -1,17 +1,14 @@
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| Attendee  | Check-in  |  Organizer |
-|   | Upload a profile picture  | Event  |
-|   | Remove a profile picture  | Profile  |
-|   | Update personal information on your own profile  |   |
+| User  | Check-in  | Profile  |
+|   | Upload a profile picture  | ProfileList  |
+|   | Remove a profile picture  | Event  |
+|   | Update personal information on your own profile  | EventList  |
 |   | Receive information from event organizers  |   |
-|   | View all details and announcements  |   |
+|   | Receive announcements  |   |
 |   | Enable/disable geolocation tracking  |   |
-
-| Name  | Responsibilities  |  Collaborators |
-|---|---|---|
-| Organizer  | Create a new event  | Attendee  |
-|   | Generate a unique QR code for attendee check-ins |  Event |
+|   | Create a new event  |   |
+|   | Generate a unique QR code for attendee check-ins |   |
 |   | Reuse an existing QR code for attendee check-ins  |   |
 |   | View attendees who have checked in  |   |
 |   | Send notifications to all attendees  |   |
@@ -20,12 +17,9 @@
 |   | Track real-time attendance   |   |
 |   | Receive alerts for important milestones |   |
 |   | See how many times an attendee has checked into an event |   |
-|   | Create a new event |   |
 |   | Generate a unique promotion QR code linking to the event description and event poster |   |
 |   | Share a generator QR code to other apps for updating information |   |
-|   | Enable/disable geolocation tracking  |   |
-
-
+|   | Enable/disable geolocation for event  |   |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|

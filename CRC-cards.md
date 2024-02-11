@@ -2,7 +2,7 @@
 |---|---|---|
 | Attendee  | Check-in  |  Organizer |
 |   | Upload a profile picture  | Event  |
-|   | Remove a profile picture  |   |
+|   | Remove a profile picture  | Profile  |
 |   | Update personal information on your own profile  |   |
 |   | Receive information from event organizers  |   |
 |   | View all details and announcements  |   |
@@ -14,11 +14,11 @@
 |   | Generate a unique QR code for attendee check-ins |  Event |
 |   | Reuse an existing QR code for attendee check-ins  |   |
 |   | View attendees who have checked in  |   |
-|   | Send notifications to all attenddes  |   |
+|   | Send notifications to all attendees  |   |
 |   | Upload an event poster  |   |
 |   | Reuse an existing QR code  |   |
 |   | Track real-time attendance   |   |
-|   | Receive alerts for important milestone  |   |
+|   | Receive alerts for important milestones |   |
 |   | See how many times an attendee has checked into an event |   |
 |   | Create a new event |   |
 |   | Generate a unique promotion QR code linking to the event description and event poster |   |
@@ -35,21 +35,35 @@
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| ImageList  |   |   |
-|   |   |   |
-|   |   |   |
-
-| Name  | Responsibilities  |  Collaborators |
-|---|---|---|
-|   |   |   |
-|   |   |   |
+| ImageList  | Stores images  | Administrator  |
+|   | Gets images  | User  |
 |   |   |   |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| Administrator  | Views all profiles  | ImageList  |
+|   | Views all events  | ProfileList  |
+|   | Vies all images  |  EventList |
+|   | Removes profiles  |   |
+|   |  Removes events |   |
+|   |  Removes images |   |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| Profile  | Edited by attendee  | Attendee  |
+|   |  Viewed by attendee | Organizer  |
+|   | Viewed by administrator  |  Administrator |
+|   | Removed by Administrator  |   |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| EventList  | Stores events  |  Event |
+|   | gets events  | Administrator  |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| ProfileList  | Stores profiles  |  Profile |
+|   | Gets profiles  | Administrator  |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|

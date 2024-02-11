@@ -1,12 +1,12 @@
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| Example  | addThing  |  OtherClass |
-|   | deleteThing  |   |
+| Attendee  |   |   |
+|   |   |   |
 |   |   |   |
 |   |   |   |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-|   |   |   |
+| Organizer  |   |   |
 |   |   |   |
 |   |   |   |

@@ -26,6 +26,8 @@
 | Event  | Store QR code for check-in  | User  |
 |   |  Store QR code for event description | EventList  |
 |   | Contain the event description and/or poster (represent itself)  |   |
+|   | Access different pages  | SidebarFragment  |
+
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
@@ -41,6 +43,8 @@
 |   | Removes profiles  |   |
 |   |  Removes events |   |
 |   |  Removes images |   |
+|   | Access different pages  | SidebarFragment  |
+
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
@@ -48,11 +52,15 @@
 |   |  Viewed by attendee | Administrator  |
 |   | Viewed by administrator  |   |
 |   | Removed by Administrator  |   |
+|   | Access different pages  | SidebarFragment  |
+
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | EventList  | Stores events  |  Event |
 |   | gets events  | Administrator  |
+|   | Access different pages  | SidebarFragment  |
+
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
@@ -61,16 +69,21 @@
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| MainActivity  | View an event  | Event  |
-|   | View list of events  | EventList  |
-|   | View a user  | User  |
-|   | View a list of profiles  | ProfileList  |
-|   | View a profile  | Profile  |
-|   | Display images  | ImageList  |
-|   | View admin controls  | Administrator  |
-|   | Store event content  | EventArrayAdapter  |
-|   | Store user content  | UserArrayAdapter  |
-|   | Store profile content  | ProfileArrayAdapter  |
+| SidebarFragment  | Access the scanner  | MainScreen  |
+|   | Access user profile  | Profile  |
+|   | Access an event  | Event  |
+|   | View events  | EventList  |
+|   | Access admin controls  | Administrator  |
+|   | The attendee  | User  |
+
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| MainScreen  | View events  | EventList  |
+|   | Sign into event  | Event  |
+|   | Who is accessing  | User  |
+|   | Access different pages  | SidebarFragment  |
+
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|

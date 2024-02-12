@@ -109,3 +109,11 @@ Description: The ProfileArrayAdapter has the responsibility to connect between p
 | ProfileArrayAdapter  | Connects profile XML with profile class  | Profile  |
 |   | Data of each profile stored in the profile list  | ProfileList  |
 
+Description: The ImageArrayAdapter has the responsibility to connect between image XML and the image class.
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| ImageArrayAdapter  | Connects image XML with image class  | ImageList  |
+|   | Data of each image stored in the image list  |   |
+
+
+

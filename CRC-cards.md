@@ -22,6 +22,7 @@ Description: The User class represents both organizers and attendees who can cre
 |   | Share a generator QR code to other apps for updating information |   |
 |   | Enable/disable geolocation for event  |   |
 
+
 Description: The event shows the details of a specific event, which users interact with. 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
@@ -30,24 +31,26 @@ Description: The event shows the details of a specific event, which users intera
 |   | Contain the event description and/or poster (represent itself)  |   |
 |   | Access different pages  | SidebarFragment  |
 
+
 Description: The ImageList is a storages class for all images. Its purpose is to store and retrieve images for users and administrators. It is an array list of Images. 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | ImageList  | Stores images  | Administrator  |
 |   | Gets images  | User  |
 
-Description: The Administrator class represents an administrator. It is an extension of the User class. In addition to the responsibilities of the User class, they can access different pages, view and remove all profiles, events, images.
+
+Description: The Administrator class represents an administrator. It is an extension of the User class. In addition to the responsibilities of the User class, they can access different pages and remove all profiles, events, images.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | Administrator  | Views all profiles  | ImageList  |
 |   | Views all events  | ProfileList  |
-|   | Vies all images  |  EventList |
+|   | Views all images  |  EventList |
 |   | Removes profiles  |   |
 |   |  Removes events |   |
 |   |  Removes images |   |
 |   | Access different pages  | SidebarFragment  |
 
-Description: The Profile, a page which contains customized data that a user inputs, represents a user's profile. 
+Description: The Profile, a page that contains customized data that a user inputs, represents a user's profile. 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | Profile  | Edited by attendee  | User  |
@@ -79,7 +82,7 @@ Description: The SidebarFragment represents a sidebar that provides access to va
 |   | Access admin controls  | Administrator  |
 |   | The attendee  | User  |
 
-Description: The page that contains the QR scanner and view a recent event.
+Description: The MainScreen represents the main screen, the page that contains the QR scanner and views a recent event, which users access first in the app.  
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | MainScreen  | View events  | EventList  |
@@ -87,15 +90,20 @@ Description: The page that contains the QR scanner and view a recent event.
 |   | Who is accessing  | User  |
 |   | Access different pages  | SidebarFragment  |
 
+Description: The EventArrayAdapter has the responsibility to connect between event XML and the event class.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | EventArrayAdapter  | Connects event XML with event class  | Event  |
 |   | Data of each event stored in event list  | EventList  |
 
+
+Description: The UserArrayAdapter has the responsibility to connect between user XML and the user class.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | UserArrayAdapter  | Connects user XML with user class  | User  |
 
+
+Description: The ProfileArrayAdapter has the responsibility to connect between profile XML and the profile class.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | ProfileArrayAdapter  | Connects profile XML with profile class  | Profile  |

@@ -22,6 +22,7 @@ Description: User class represents both organizers and attendees who are able to
 |   | Share a generator QR code to other apps for updating information |   |
 |   | Enable/disable geolocation for event  |   |
 
+Description: A page which shows the details of a specific event.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | Event  | Store QR code for check-in  | User  |
@@ -36,6 +37,7 @@ Description: User class represents both organizers and attendees who are able to
 |   | Gets images  | User  |
 |   |   |   |
 
+Description: An extension of the User class, can edit every event and profile.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | Administrator  | Views all profiles  | ImageList  |
@@ -46,7 +48,7 @@ Description: User class represents both organizers and attendees who are able to
 |   |  Removes images |   |
 |   | Access different pages  | SidebarFragment  |
 
-
+Description: A page which contains customized data that a user inputs.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | Profile  | Edited by attendee  | User  |
@@ -55,19 +57,20 @@ Description: User class represents both organizers and attendees who are able to
 |   | Removed by Administrator  |   |
 |   | Access different pages  | SidebarFragment  |
 
-
+Description: Page which displays events.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | EventList  | Stores events  |  Event |
 |   | gets events  | Administrator  |
 |   | Access different pages  | SidebarFragment  |
 
-
+Description: Page which displays profiles.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | ProfileList  | Stores profiles  |  Profile |
 |   | Gets profiles  | Administrator  |
 
+Description: The sidebar for accessing various pages and navigating the app. 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | SidebarFragment  | Access the scanner  | MainScreen  |
@@ -77,14 +80,13 @@ Description: User class represents both organizers and attendees who are able to
 |   | Access admin controls  | Administrator  |
 |   | The attendee  | User  |
 
-
+Description: The page which contains the QR scanner and view a recent event.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | MainScreen  | View events  | EventList  |
 |   | Sign into event  | Event  |
 |   | Who is accessing  | User  |
 |   | Access different pages  | SidebarFragment  |
-
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|

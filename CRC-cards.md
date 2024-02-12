@@ -61,16 +61,16 @@
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| MainActivity  |   | Event  |
-|   |   | EventList  |
-|   |   | User  |
-|   |   | ProfileList  |
-|   |   | Profile  |
-|   |   | ImageList  |
-|   |   | Administrator  |
-|   |   | EventArrayAdapter  |
-|   |   | UserArrayAdapter  |
-|   |   | ProfileArrayAdapter  |
+| MainActivity  | View an event  | Event  |
+|   | View list of events  | EventList  |
+|   | View a user  | User  |
+|   | View a list of profiles  | ProfileList  |
+|   | View a profile  | Profile  |
+|   | Display images  | ImageList  |
+|   | View admin controls  | Administrator  |
+|   | Store event content  | EventArrayAdapter  |
+|   | Store user content  | UserArrayAdapter  |
+|   | Store profile content  | ProfileArrayAdapter  |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|

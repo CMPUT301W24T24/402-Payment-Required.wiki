@@ -1,4 +1,4 @@
-Description: User class represents both organizers and attendees.
+Description: User class represents both organizers and attendees who are able to create their own personal events and also able to attend others'events.
 | Name  | Responsibilities  | Collaborators |
 |---|---|---| 
 | User  | Check-in  | Profile  |

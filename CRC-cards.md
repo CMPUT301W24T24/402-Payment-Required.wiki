@@ -61,12 +61,25 @@
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-|   |   |   |
+| MainActivity  |   |   |
 |   |   |   |
 |   |   |   |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
+| EventArrayAdapter  |   |   |
 |   |   |   |
 |   |   |   |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| UserArrayAdapter  |   |   |
 |   |   |   |
+|   |   |   |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| ProfileArrayAdapter  |   |   |
+|   |   |   |
+|   |   |   |
+

@@ -1,5 +1,4 @@
-|Description: User class is composed of both organizers and attendees|
-
+Description: User class represents both organizers and attendees.
 | Name  | Responsibilities  | Collaborators |
 |---|---|---| 
 | User  | Check-in  | Profile  |

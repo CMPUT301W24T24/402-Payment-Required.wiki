@@ -1,4 +1,6 @@
-| Name  | Responsibilities  | Collaborators | Description | 
+|Description: User class is composed of both organizers and attendees|
+
+| Name  | Responsibilities  | Collaborators |
 |---|---|---| 
 | User  | Check-in  | Profile  |
 |   | Upload a profile picture  | ProfileList  |

@@ -1,5 +1,5 @@
-| Name  | Responsibilities  |  Collaborators |
-|---|---|---|
+| Name  | Responsibilities  | Collaborators | Description | 
+|---|---|---| 
 | User  | Check-in  | Profile  |
 |   | Upload a profile picture  | ProfileList  |
 |   | Remove a profile picture  | Event  |

@@ -75,18 +75,18 @@
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | EventArrayAdapter  |   | Event  |
-|   |   | MainActivity  |
-|   |   | EventList  |
+|   | Connects the event data with the UI  | MainActivity  |
+|   | Data of each event stored in event list  | EventList  |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | UserArrayAdapter  |   | User  |
-|   |   | MainActivity  |
+|   | Connects the user data with the UI  | MainActivity  |
 |   |   |   |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | ProfileArrayAdapter  |   | Profile  |
-|   |   | MainActivity  |
-|   |   | ProfileList  |
+|   | Connects the profile data with the UI  | MainActivity  |
+|   | Data of each profile stored in the profile list  | ProfileList  |
 

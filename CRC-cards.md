@@ -74,19 +74,19 @@
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| EventArrayAdapter  |   | Event  |
+| EventArrayAdapter  | Connects event XML with event class  | Event  |
 |   | Connects the event data with the UI  | MainActivity  |
 |   | Data of each event stored in event list  | EventList  |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| UserArrayAdapter  |   | User  |
+| UserArrayAdapter  | Connects user XML with user class  | User  |
 |   | Connects the user data with the UI  | MainActivity  |
 |   |   |   |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| ProfileArrayAdapter  |   | Profile  |
+| ProfileArrayAdapter  | Connects profile XML with profile class  | Profile  |
 |   | Connects the profile data with the UI  | MainActivity  |
 |   | Data of each profile stored in the profile list  | ProfileList  |
 

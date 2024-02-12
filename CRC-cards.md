@@ -61,25 +61,32 @@
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| MainActivity  |   |   |
-|   |   |   |
+| MainActivity  |   | Event  |
+|   |   | EventList  |
+|   |   | User  |
+|   |   | ProfileList  |
+|   |   | Profile  |
+|   |   | ImageList  |
+|   |   | Administrator  |
+|   |   | EventArrayAdapter  |
+|   |   | UserArrayAdapter  |
+|   |   | ProfileArrayAdapter  |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| EventArrayAdapter  |   | Event  |
+|   |   | MainActivity  |
+|   |   | EventList  |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| UserArrayAdapter  |   | User  |
+|   |   | MainActivity  |
 |   |   |   |
 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| EventArrayAdapter  |   |   |
-|   |   |   |
-|   |   |   |
-
-| Name  | Responsibilities  |  Collaborators |
-|---|---|---|
-| UserArrayAdapter  |   |   |
-|   |   |   |
-|   |   |   |
-
-| Name  | Responsibilities  |  Collaborators |
-|---|---|---|
-| ProfileArrayAdapter  |   |   |
-|   |   |   |
-|   |   |   |
+| ProfileArrayAdapter  |   | Profile  |
+|   |   | MainActivity  |
+|   |   | ProfileList  |
 

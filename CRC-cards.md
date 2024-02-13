@@ -80,6 +80,7 @@ Description: The SidebarFragment represents a sidebar that provides access to va
 |   | Access an event  | Event  |
 |   | View events  | EventList  |
 |   | Access admin controls  | Administrator  |
+|   | View notifications | NotificationList  |
 |   | The attendee  | User  |
 
 Description: The MainScreen represents the main screen, the page that contains the QR scanner and views a recent event, which users access first in the app.  
@@ -115,20 +116,25 @@ Description: The ImageArrayAdapter has the responsibility to connect between ima
 | ImageArrayAdapter  | Connects image XML with image class  | ImageList  |
 |   | Data of each image stored in the image list  |   |
 
+Description: The page which contains the data for a notification received by a user or sent out by an organizer.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| Notification  |   | NotificationList  |
-|   |   |   |
+| Notification  | Stores notifications  | NotificationList  |
+|   | The attendee receiving notification  | User  |
+|   | Access different pages  | SidebarFragment  |
 
+Description: The page which contains a list of all the notifications a user receives. 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| NotificationList  |   | Notification  |
-|   |   |   |
+| NotificationList  | Stores notifications  | Notification  |
+|   | The attendee receiving notifications  | User  |
+|   | Access different pages  | SidebarFragment  |
 
+Description: The NotificationArrayAdapter has the responsibility to connect between Notification XML and the Notification class.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
-| NotificationArrayAdapter  |   | NotificationList  |
-|   |   | Notification  |
+| NotificationArrayAdapter  | Data of each notification stored in a notification list  | NotificationList  |
+|   | Connects Notification XML with Notification class  | Notification  |
 
 
 

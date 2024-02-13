@@ -115,5 +115,20 @@ Description: The ImageArrayAdapter has the responsibility to connect between ima
 | ImageArrayAdapter  | Connects image XML with image class  | ImageList  |
 |   | Data of each image stored in the image list  |   |
 
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| Notification  |   | NotificationList  |
+|   |   |   |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| NotificationList  |   | Notification  |
+|   |   |   |
+
+| Name  | Responsibilities  |  Collaborators |
+|---|---|---|
+| NotificationArrayAdapter  |   | NotificationList  |
+|   |   | Notification  |
+
 
 

@@ -1,6 +1,7 @@
 ## Mockups
 
 ## Storyboard
+![Storyboard](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99107346/ca1676b5-8f3e-4820-89c6-6cd8dc18ee80)
 
 ## CRC cards
 Description: The User class represents both organizers and attendees who can create their own events and also able to attend other users' events.

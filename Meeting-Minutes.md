@@ -14,6 +14,7 @@
 - Email courtesy: send the name and CCID
 - Add TA to organization
   
+
 ## Feb 8 2024
 - Read part 2
 - Make sure to read project parts
@@ -52,6 +53,7 @@
 - Look into github projects and github wikis
 - Wiki should explain any tags that are made
 - Wiki should explain anything else that is ambiguous. 
+  
 
 ## Feb 15 2024
 - To fix storyboard

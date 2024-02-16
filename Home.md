@@ -1,4 +1,4 @@
-Welcome to the 402-Payment-Required wiki!
+# Welcome to the 402-Payment-Required wiki!
 
 ```mermaid
 graph LR;
@@ -9,3 +9,7 @@ graph LR;
     style A fill:#53fc7b,stroke-width:4px,color:#3d3d3d;
     style B fill:#53fc7b,stroke-width:4px,color:#3d3d3d;
 ```
+
+## Reference for Risk Level
+
+## Reference for Story Point

@@ -12,27 +12,27 @@ graph LR;
 
 ## Reference for Risk Level
 ### High Risk Level  
-means this task is extremely important to complete
+- means this task is extremely important to complete
 
 ### Medium Risk Level  
-means this task is somewhat important to complete
+- means this task is somewhat important to complete
 
 ### Low Risk Level  
-means this task is not important to complete (an add on feature)
+- means this task is not important to complete (an add on feature)
 
 ## Reference for Story Point
 ### Story Point 1  
-means this task takes 1 hour or less to complete
+- means this task takes 1 hour or less to complete
 
 ### Story Point 3  
-means this task takes 3 hours or less to complete
+- means this task takes 3 hours or less to complete
 
 ### Story Point 5  
-means this task takes 5 hours or less to complete
+- means this task takes 5 hours or less to complete
 
 ### Story Point 8  
-means this task takes 8 hours or less to complete
+- means this task takes 8 hours or less to complete
 
 ### Story Point 8+  
-means this task takes 8 or more hours to complete
+- means this task takes 8 or more hours to complete
 

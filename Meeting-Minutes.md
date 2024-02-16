@@ -22,7 +22,7 @@
 - Read project part 2 
 - Backlogs are in github (big to do list)
 - User story are the requirements in english (what the user wants to do in the app)
- - In progress, if someone else is working on it
+  - In progress, if someone else is working on it
 In review (done, just made a pull request yet to be reviewed)
 All story boards should 
 

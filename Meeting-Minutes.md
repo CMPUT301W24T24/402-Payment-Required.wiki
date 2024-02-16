@@ -23,22 +23,33 @@
 - Backlogs are in github (big to do list)
 - User story are the requirements in english (what the user wants to do in the app)
   - In progress, if someone else is working on it
-In review (done, just made a pull request yet to be reviewed)
-All story boards should 
+  - In review (done, just made a pull request yet to be reviewed)
+  - All story boards should 
 
-Make a new project to make new backlog
-Tags
-Risk Level: 
-High Risk level is high priority
-Med Risk is med priority
-Low Risk is low priority
-Story points are estimated time to complete ticket (always round up) (in ranges [1,3,5,8,12])
-A tag that specifies when to have the log done by (halfway for example)
-Stats tag is what process its in
-(may have to make our own tags)
+- Make a new project to make new backlog
+- Tags
+  - Risk Level: 
+    - High Risk level is high priority
+    - Med Risk is med priority
+    - Low Risk is low priority
+  - Story points are estimated time to complete ticket (always round up) (in ranges [1,3,5,8,12])
+  - A tag that specifies when to have the log done by (halfway for example)
+  - Stats tag is what process its in
+  - (may have to make our own tags)
 
-Once done part 2 start part 3 (get started as early as possible)
-Use Figma to create a storyboard (required for pt. 2) https://www.figma.com/
-Each page and a title, and purpose, and image
+- Once done part 2 start part 3 (get started as early as possible)
+- Use Figma to create a storyboard (required for pt. 2) https://www.figma.com/
+  - Each page and a title, and purpose, and image
 
-Storyboard needs Sequence diagram
+- Storyboard needs Sequence diagram
+- CRC cards require: (they go in the wiki ) (can be images)
+  - Title
+- Methods (at least the bare minimum)
+- Relationships (at least the bare minimum)
+- Everything should be in the wiki (no external links)
+- Take the time today to read description. Make sure we understand what is required by the end of the day.
+- Have it done on the weekend so we can start on part 3 right away.
+- Look into github projects and github wikis
+- Wiki should explain any tags that are made
+- Wiki should explain anything else that is ambiguous. 
+

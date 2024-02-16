@@ -13,17 +13,6 @@ Description: The User class represents both organizers and attendees who can cre
 |   | Receive information from event organizers  |   |
 |   | Receive announcements  |   |
 |   | Enable/disable geolocation tracking  |   |
-|   | Create a new event  |   |
-|   | Generate a unique QR code for attendee check-ins |   |
-|   | Reuse an existing QR code for attendee check-ins  |   |
-|   | View attendees who have checked in  |   |
-|   | Send notifications to all attendees  |   |
-|   | Upload an event poster  |   |
-|   | Reuse an existing QR code  |   |
-|   | Track real-time attendance   |   |
-|   | Receive alerts for important milestones |   |
-|   | See how many times an attendee has checked into an event |   |
-|   | Generate a unique promotion QR code linking to the event description and event poster |   |
 |   | Share a generator QR code to other apps for updating information |   |
 |   | Enable/disable geolocation for event  |   |
 
@@ -35,7 +24,17 @@ Description: The event shows the details of a specific event, which users intera
 |   |  Store QR code for event description | EventList  |
 |   | Contain the event description and/or poster (represent itself)  |   |
 |   | Access different pages  | SidebarFragment  |
-  
+|   | Create a new event  |   |
+|   | View attendees who have checked in  |   |
+|   | Generate a unique QR code for attendee check-ins |   |
+|   | Send notifications to all attendees  |   |
+|   | Upload an event poster  |   |
+|   | Reuse an existing QR code  |   |
+|   | Track real-time attendance   |   |
+|   | Receive alerts for important milestones |   |
+|   | See how many times an attendee has checked into an event |   |
+|   | Generate a unique promotion QR code linking to the event description and event poster |   |
+
 
 Description: The ImageList is a storages class for all images. Its purpose is to store and retrieve images for users and administrators. It is an array list of Images. 
 | Name  | Responsibilities  |  Collaborators |

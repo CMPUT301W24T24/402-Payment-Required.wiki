@@ -1,0 +1,15 @@
+## Feb 1 2024
+- For part 1 set up branch protection 
+- Generic questions go to TA (Neel) (give a heads up) (not 12 in the morning) (free all day) (8am - 8pm)
+- General questions and Client specific for Profs on eClass
+- This whole class is a role playing game 
+- Project is doable in 1 week (do not leave it to the end thought)
+- All documentation goes to github (pages)
+- Attendance is part of the mark (make sure to put in the effort to communicate with the team)
+- Keep a workload balance
+- 1 repo throughout the entirety of the project
+- Start off with a complete blank template
+- Watch the github videos
+- Communication: Discord (create two channels)
+- Email courtesy: send the name and CCID
+- Add TA to organization

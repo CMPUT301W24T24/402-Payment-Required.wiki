@@ -11,11 +11,11 @@ graph LR;
 ```
 
 ## Reference for Risk Level
-### High tag means a High Risk Level
+### High Risk Level means this task is extremely important to complete
 
-### Medium Risk Level
+### Medium Risk Level means this task is somewhat important to complete
 
-### Low Risk Level
+### Low Risk Level means this task is not important to complete (an add on feature)
 
 ## Reference for Story Point
 ### 1 hour

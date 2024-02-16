@@ -3,7 +3,7 @@
 ```mermaid
 graph LR;
     A([Project Part 0]) --> B([Project Part 1]);
-    B --> C([<a href='https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Part-2'>Project Part 2</a>]);
+    B --> C([Project Part 2]);
     C --> D([Project Part 3]);
     D --> E([Project Part 4]);
     style A fill:#53fc7b,stroke-width:4px,color:#3d3d3d;

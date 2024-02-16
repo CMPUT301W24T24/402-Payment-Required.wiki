@@ -6,6 +6,6 @@ Create an event management system where attendees check in using QR codes on the
 >Friday, 16 February, 4:00 PM  
 
 **TODO**: 
->- Product [Backlog](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Part-2#mockups)
+>- Product [Backlog](https://github.com/orgs/CMPUT301W24T24/projects/2/views/5)
 >- User Interface [Mockups](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Part-2#mockups) and [Storyboard](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Part-2#storyboard) Sequences
 >- [Object-Oriented Analysis (CRC cards)](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Part-2#crc-cards)

@@ -67,7 +67,7 @@
     - User is an object -> to represent the user 
     - Tracking is technically should be in events
     - How do we know what users at what event if users have the responsibility to track their own events?
-    - Should we delegate some of the responsibilities from the user class to the event class?
+  - Should we delegate some of the responsibilities from the user class to the event class?
 
 - Backlog:
   - In progress before block

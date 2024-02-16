@@ -53,3 +53,34 @@
 - Wiki should explain any tags that are made
 - Wiki should explain anything else that is ambiguous. 
 
+## Feb 15 2024
+- To fix storyboard
+- Four parts: mockups, story boards
+  - Mockups: explains page description (should be done separately with the story board) -> just copy paste.
+  - Story board: explains how do I get one page from the other (navigation)
+    - The Arrow: if the user clicks on the button, then … -> having the images (you should let the TA know how we do with it - click?) 
+    - Put in big bold letters at the top (every arrow is a click)
+    - This page is linked to another page using button
+
+- CRC cards: 
+  - The user class: should the user tracks the event or the event tracks the event? Am I tracking my event? 
+    - User is an object -> to represent the user 
+    - Tracking is technically should be in events
+    - How do we know what users at what event if users have the responsibility to track their own events?
+    - Should we delegate some of the responsibilities from the user class to the event class?
+
+- Backlog:
+  - In progress before block
+  - Add one more column 
+  - Create github issues as well. Go to projects -> repo -> add tags -> add risk level, 
+    story points (figure out later) (modify issues)
+
+
+- Wiki:
+  - Make a new page called “part two release” and link everything for part two in there -> storyboard, mockup, backlog, crc cards, meeting minutes
+  - Outline how we classified story points. (In units of days? hours?)
+  - Outline how we define risk level. (what high, medium, low mean)
+
+- General:
+  - CRC Cards give a place to start coding. If you realize the class is unimplementable that when you change the CRC Cards to reflect something implementable. 
+  - The boringest submission deadline is part 2

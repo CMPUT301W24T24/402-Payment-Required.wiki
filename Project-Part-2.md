@@ -1,3 +1,7 @@
+## Mockups
+
+## Storyboard
+
 ## CRC cards
 Description: The User class represents both organizers and attendees who can create their own events and also able to attend other users' events.
 | Name  | Responsibilities  | Collaborators |

@@ -11,5 +11,20 @@ graph LR;
 ```
 
 ## Reference for Risk Level
+### High Risk Level
+
+### Medium Risk Level
+
+### Low Risk Level
 
 ## Reference for Story Point
+### 1 hour
+
+### 3 hours
+
+### 5 hours
+
+### 8 hours
+
+### 8+ hours
+

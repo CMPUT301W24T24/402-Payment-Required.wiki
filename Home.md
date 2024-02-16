@@ -9,7 +9,7 @@ graph LR;
     style A fill:#53fc7b,stroke-width:4px,color:#3d3d3d;
     style B fill:#53fc7b,stroke-width:4px,color:#3d3d3d;
 ```
-
+---
 ## Reference for Risk Level
 The risk level is estimated by the importance of each task (feature) towards the app.
 ### High Risk Level  
@@ -23,7 +23,7 @@ The risk level is estimated by the importance of each task (feature) towards the
 ### Low Risk Level  
 - This means this task is not important to complete (an add on feature)
 - Most of the tasks under this category are not as important, but they are nice to have
-
+---
 ## Reference for Story Point
 Story Point is the estimated time to finish a task (feature).  
 It is estimated by how complex each task is, how much extra resources are needed (to learn), and how much understanding we have for each task.

@@ -1,3 +1,4 @@
+## CRC cards
 Description: The User class represents both organizers and attendees who can create their own events and also able to attend other users' events.
 | Name  | Responsibilities  | Collaborators |
 |---|---|---| 
@@ -30,14 +31,14 @@ Description: The event shows the details of a specific event, which users intera
 |   |  Store QR code for event description | EventList  |
 |   | Contain the event description and/or poster (represent itself)  |   |
 |   | Access different pages  | SidebarFragment  |
-
+  
 
 Description: The ImageList is a storages class for all images. Its purpose is to store and retrieve images for users and administrators. It is an array list of Images. 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | ImageList  | Stores images  | Administrator  |
 |   | Gets images  | User  |
-
+  
 
 Description: The Administrator class represents an administrator. It is an extension of the User class. In addition to the responsibilities of the User class, they can access different pages and remove all profiles, events, images.
 | Name  | Responsibilities  |  Collaborators |
@@ -49,6 +50,7 @@ Description: The Administrator class represents an administrator. It is an exten
 |   |  Removes events |   |
 |   |  Removes images |   |
 |   | Access different pages  | SidebarFragment  |
+  
 
 Description: The Profile, a page that contains customized data that a user inputs, represents a user's profile. 
 | Name  | Responsibilities  |  Collaborators |
@@ -58,6 +60,7 @@ Description: The Profile, a page that contains customized data that a user input
 |   | Viewed by administrator  |   |
 |   | Removed by Administrator  |   |
 |   | Access different pages  | SidebarFragment  |
+  
 
 Description: The EventList, a page that displays events, is a storage class allowing events to be stored and retrieved. It's an array list of events.
 | Name  | Responsibilities  |  Collaborators |
@@ -65,12 +68,14 @@ Description: The EventList, a page that displays events, is a storage class allo
 | EventList  | Stores events  |  Event |
 |   | gets events  | Administrator  |
 |   | Access different pages  | SidebarFragment  |
+  
 
 Description: The ProfileList, page which displays profiles, is a storage class for all profiles to be stored and retrieved. It's an array list of Profiles. 
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | ProfileList  | Stores profiles  |  Profile |
 |   | Gets profiles  | Administrator  |
+  
 
 Description: The SidebarFragment represents a sidebar that provides access to various pages, and features and allows navigation within the app. 
 | Name  | Responsibilities  |  Collaborators |
@@ -82,6 +87,7 @@ Description: The SidebarFragment represents a sidebar that provides access to va
 |   | Access admin controls  | Administrator  |
 |   | View notifications | NotificationList  |
 |   | The attendee  | User  |
+  
 
 Description: The MainScreen represents the main screen, the page that contains the QR scanner and views a recent event, which users access first in the app.  
 | Name  | Responsibilities  |  Collaborators |
@@ -90,31 +96,34 @@ Description: The MainScreen represents the main screen, the page that contains t
 |   | Sign into event  | Event  |
 |   | Who is accessing  | User  |
 |   | Access different pages  | SidebarFragment  |
+  
 
 Description: The EventArrayAdapter has the responsibility to connect between event XML and the event class.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | EventArrayAdapter  | Connects event XML with event class  | Event  |
 |   | Data of each event stored in event list  | EventList  |
-
+  
 
 Description: The UserArrayAdapter has the responsibility to connect between user XML and the user class.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | UserArrayAdapter  | Connects user XML with user class  | User  |
-
+  
 
 Description: The ProfileArrayAdapter has the responsibility to connect between profile XML and the profile class.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | ProfileArrayAdapter  | Connects profile XML with profile class  | Profile  |
 |   | Data of each profile stored in the profile list  | ProfileList  |
+  
 
 Description: The ImageArrayAdapter has the responsibility to connect between image XML and the image class.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | ImageArrayAdapter  | Connects image XML with image class  | ImageList  |
 |   | Data of each image stored in the image list  |   |
+  
 
 Description: The page which contains the data for a notification received by a user or sent out by an organizer.
 | Name  | Responsibilities  |  Collaborators |
@@ -122,6 +131,7 @@ Description: The page which contains the data for a notification received by a u
 | Notification  | Stores notifications  | NotificationList  |
 |   | The attendee receiving notification  | User  |
 |   | Access different pages  | SidebarFragment  |
+  
 
 Description: The page which contains a list of all the notifications a user receives. 
 | Name  | Responsibilities  |  Collaborators |
@@ -129,12 +139,13 @@ Description: The page which contains a list of all the notifications a user rece
 | NotificationList  | Stores notifications  | Notification  |
 |   | The attendee receiving notifications  | User  |
 |   | Access different pages  | SidebarFragment  |
+  
 
 Description: The NotificationArrayAdapter has the responsibility to connect between Notification XML and the Notification class.
 | Name  | Responsibilities  |  Collaborators |
 |---|---|---|
 | NotificationArrayAdapter  | Data of each notification stored in a notification list  | NotificationList  |
 |   | Connects Notification XML with Notification class  | Notification  |
-
+  
 
 

@@ -13,7 +13,7 @@ graph LR;
 ## Reference for Risk Level
 The risk level is estimated by the importance of each task (feature) towards the app.
 According to the scenario:  
-> John, an event organizer, opens the QRCheckIn app for an upcoming tech conference. He generates a unique QR code for the event. As attendees arrive, >they use the app to scan the QR code, automatically checking them into the conference. The app updates John's dashboard in real-time, showing the >current attendance. John can also send push notifications to all attendees through the app.
+> John, an event organizer, opens the QRCheckIn app for an upcoming tech conference. He generates a unique QR code for the event. As attendees arrive, they use the app to scan the QR code, automatically checking them into the conference. The app updates John's dashboard in real-time, showing the current attendance. John can also send push notifications to all attendees through the app.
 
 ### High Risk Level  
 - This means this task is extremely important to complete

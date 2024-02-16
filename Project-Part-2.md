@@ -1,5 +1,5 @@
 ## Backlog
-Found in the "Issues" tab and the .
+Found in the "Issues" tab.
 
 ## Mockups
 ![Storyboard](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99107346/8ef3de1f-be0f-4d8b-89a8-91ba44c48b96)

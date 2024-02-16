@@ -11,7 +11,7 @@ graph LR;
 ```
 
 ## Reference for Risk Level
-### High: High Risk Level
+### High tag means a High Risk Level
 
 ### Medium Risk Level
 

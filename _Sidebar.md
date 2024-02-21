@@ -1,6 +1,22 @@
 # [Eclass Project Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)  
 Create an event management system where attendees check in using QR codes on their mobile devices. Organizers can track attendance, manage event details, and send notifications.  
 
+## [Project Part 3]
+**[eclass requirements](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590584)**
+**Deadline**:
+>Friday, 8 March 2024, 4:00 PM
+
+**Todo**
+>- Code Base of Prototype
+>- Code Documentation
+>- Test Cases
+>- Object-Oriented Design
+>- Product Backlog
+>- User Interface Mockups and Storyboard Sequences
+>- Sprint Planning and Reviews
+>- Demonstration
+
+
 ## [Project Part 2](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Part-2)
 **[eclass requirements](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590582)**  
 **Deadline**:  

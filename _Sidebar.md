@@ -2,11 +2,11 @@
 Create an event management system where attendees check in using QR codes on their mobile devices. Organizers can track attendance, manage event details, and send notifications.  
 
 ## [Project Part 3]
-**[eclass requirements](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590584)**
+**[eclass requirements](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590584)**  
 **Deadline**:
 >Friday, 8 March 2024, 4:00 PM
 
-**Todo**
+**Todo:**
 >- Code Base of Prototype
 >- Code Documentation
 >- Test Cases

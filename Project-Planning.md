@@ -3,9 +3,9 @@
 |  Name    |  Feb-19                                       |  Feb-26  |  Mar-4  |
 |----------|-----------------------------------------------|----------|---------|
 |  Brian   |  Menu
-|  Connor  |  
-|  Damon   |  
-|  Bennet  |  
+|  Connor  |  Update storyboard and seq
+|  Damon   |  UML
+|  Bennet  |  Update storyboard and seq
 |  Tina    |  
-|  Zane    |  
+|  Zane    |  UML
 

@@ -6,6 +6,6 @@
 |  Connor  |  Update storyboard and seq
 |  Damon   |  UML
 |  Bennet  |  Update storyboard and seq
-|  Tina    |  
+|  Tina    |  Update storyboard
 |  Zane    |  UML
 

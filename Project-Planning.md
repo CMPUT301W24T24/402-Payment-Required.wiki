@@ -1,7 +1,8 @@
 
 ## Weekly Sprint
-|  Name    |  Feb-19                                       |  Feb-26  |  Mar-4  |
-|----------|-----------------------------------------------|----------|---------|
+# Feb-19 - Feb 26
+|  Name    |  Plan to do                                   |  What's Finished  |  Review  |
+|----------|-----------------------------------------------|-------------------|---------|
 |  Brian   |  Menu
 |  Connor  |  Update storyboard and seq
 |  Damon   |  UML

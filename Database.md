@@ -7,7 +7,7 @@
 ### Users
 | *id*   | name      | picture       | email              | phone      | homepage      | geo     | admin   |
 |--------|-----------|---------------|--------------------|------------|---------------|---------|---------|
-| String | String    | Bytes         | String             | String     | String        | Boolean | Boolean |
+| String | String    | Reference     | String             | String     | String        | Boolean | Boolean |
 | 1f1f1  | chihuahua | chihuahua.png | chihuahua@test.com | 8251231234 | chihuahua.com | true    | false   |
 
 ### Events

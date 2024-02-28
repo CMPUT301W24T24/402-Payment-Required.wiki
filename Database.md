@@ -17,7 +17,7 @@
 | tata   | id_aa   | myevent1 | poster1.png | 2024-01-01 10:23:00 MST | Engineering Teaching and Learning Complex | 53.5271          | -113.5289         | wadw 11     | checkin.png | 113134    | event.png | true    | -1      |
 
 ### CheckIn
-| *id*     | user_id   | event_id   | time                    | location_geo_lat | location_geo_long |
+| *id*   | user_id   | event_id   | time                    | location_geo_lat | location_geo_long |
 |--------|-----------|------------|-------------------------|------------------|-------------------|
 | String | String    | String     | Date and time           | Float            | Float             |
 | random | 1123      | 2245       | 2024-01-01 10:23:00 MST | 53.5271          | -113.5289         |
@@ -28,4 +28,8 @@
 | String | String    | String     |
 | random | 1123      | 2245       |
 
-### Notifications
+### Notifications (inside Events collection)
+| *id*   | time             | message    |
+|--------|------------------|------------|
+| String | Date and time    | String     |
+| random | 1123             | 2245       |

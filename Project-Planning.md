@@ -1,6 +1,6 @@
 
 ## Weekly Sprint
-# Feb-19 - Feb 26
+### Feb-19 - Feb 26
 |  Name    |  Plan to do                                   |  What's Finished  |  Review  |
 |----------|-----------------------------------------------|-------------------|---------|
 |  Brian   |  Menu

@@ -11,10 +11,10 @@
 | 1f1f1  | chihuahua | chihuahua.png | chihuahua@test.com | 8251231234 | chihuahua.com | true    | false   |
 
 ### Events
-| *id*   | name     | poster      | time                    | location                                  | location_geo_lat | location_geo_long | checkin_msg | checkin_qr  | event_msg | event_qr  | geo     |
-|--------|----------|-------------|-------------------------|-------------------------------------------|------------------|-------------------|-------------|-------------|-----------|-----------|---------|
-| String | String   | Bytes       | Date and time           | String                                    | Float            | Float             | String      | Bytes       | String    | Bytes     | Boolean |
-| tata   | myevent1 | poster1.png | 2024-01-01 10:23:00 MST | Engineering Teaching and Learning Complex | 53.5271          | -113.5289         | wadw 11     | checkin.png | 113134    | event.png | true    |
+| *id*   | host_id | name     | poster      | time                    | location                                  | location_geo_lat | location_geo_long | checkin_msg | checkin_qr  | event_msg | event_qr  | geo     |
+|--------|---------|----------|-------------|-------------------------|-------------------------------------------|------------------|-------------------|-------------|-------------|-----------|-----------|---------|
+| String | String  | String   | Bytes       | Date and time           | String                                    | Float            | Float             | String      | Bytes       | String    | Bytes     | Boolean |
+| tata   | id_aa   | myevent1 | poster1.png | 2024-01-01 10:23:00 MST | Engineering Teaching and Learning Complex | 53.5271          | -113.5289         | wadw 11     | checkin.png | 113134    | event.png | true    |
 
 ### CheckIn
 | id     | user_id   | event_id   | time                    | location_geo_lat | location_geo_long |

@@ -5,13 +5,13 @@
 | Example   |
 
 ### Users
-| *id*   | name      | picture       | email              | phone      | homepage      | geo     | admin   |
+| *id*   | name      | imageRef      | email              | phone      | homepage      | geo     | admin   |
 |--------|-----------|---------------|--------------------|------------|---------------|---------|---------|
-| String | String    | String     | String             | String     | String        | Boolean | Boolean |
+| String | String    | String        | String             | String     | String        | Boolean | Boolean |
 | 1f1f1  | chihuahua | chihuahua.png | chihuahua@test.com | 8251231234 | chihuahua.com | true    | false   |
 
 ### Events
-| *id*   | host | name     | posterRef      | time                    | location                                  | location_geo_lat | location_geo_long | checkin_msg | checkin_qr  | event_msg | event_qr  | geo     |  limit  |
+| *id*   | host    | name     | posterRef   | time                    | location                                  | location_geo_lat | location_geo_long | checkin_msg | checkin_qr  | event_msg | event_qr  | geo     |  limit  |
 |--------|---------|----------|-------------|-------------------------|-------------------------------------------|------------------|-------------------|-------------|-------------|-----------|-----------|---------|---------|
 | String | Reference  | String   | String       | Date and time           | String                                    | Float            | Float             | String      | Bytes       | String    | Bytes     | Boolean | Integer |
 | tata   | id_aa   | myevent1 | poster1.png | 2024-01-01 10:23:00 MST | Engineering Teaching and Learning Complex | 53.5271          | -113.5289         | wadw 11     | checkin.png | 113134    | event.png | true    | -1      |

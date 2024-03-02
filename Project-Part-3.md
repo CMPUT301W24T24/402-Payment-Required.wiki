@@ -6,3 +6,6 @@ Project Part 3
 ## Mockup
 ![Mockup](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99700833/584747cc-46f0-44d6-9f9a-9ad02836587e)
 
+![Mockup](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99700833/8a19be1d-dff3-4260-8ebe-bf309e335c03)
+
+

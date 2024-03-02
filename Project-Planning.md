@@ -13,7 +13,7 @@
 ### Feb-29 - Mar-7
 |  Name    |  Plan to do                                   |  What's Finished  |  Review  |
 |----------|-----------------------------------------------|-------------------|----------|
-|  Brian   |  Admin Menu, create event and qr code generate
+|  Brian   |  Admin Menu and qr code generate  |  Admin menu  
 |  Connor  |  
 |  Damon   |  
 |  Bennet  |  

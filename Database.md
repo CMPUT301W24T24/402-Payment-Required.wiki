@@ -25,7 +25,7 @@
 ### SignUpTable
 | *id*   | user_id   | event_id   |
 |--------|-----------|------------|
-| String | Reference | Reference  |
+| String | String    | String     |
 | random | 1123      | 2245       |
 
 ### Notifications (inside Events collection)

@@ -6,7 +6,7 @@ Project Part 3
 ## Mockup
 ![Mockup](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99700833/8a19be1d-dff3-4260-8ebe-bf309e335c03)
 
-##UML
-![UML]
+## UML
+
 
 

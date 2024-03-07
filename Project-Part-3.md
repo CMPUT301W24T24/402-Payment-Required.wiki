@@ -22,7 +22,6 @@ Project Part 3
 |   | Can update their profile picture  |   |
 |   | Can update their personal information  |   |
 
-
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | UserList  | Stores users  | User  |
@@ -39,7 +38,6 @@ Project Part 3
 | Database  | Fetches users  | User  |
 |   | Interacted with by MainActivity  | MainActivity  |
 |   | Stores all data in relation to events, users, profiles, etc..  |   |
-
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -75,7 +73,6 @@ Project Part 3
 | EventList  | Contains all events  | Event  |
 |   | Can add/remove events  |   |
 
-
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | EventArrayAdaptor  | Connects event data to the UI  | Event  |
@@ -85,7 +82,6 @@ Project Part 3
 | AllImagesFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | AllImagesViewModel  |
 |   | For an admin to view all profile images  |   |
-
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -97,7 +93,6 @@ Project Part 3
 |   | Works with Viewmodel  | AllEventsViewModel  |
 |   | For an admin to view every event  |   |
 
-
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | AllEventsViewModel  | Works with Fragment  | AllEventsFragment  |
@@ -107,7 +102,6 @@ Project Part 3
 | AllProfilesFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | AllProfilesViewModel  |
 |   | For an admin to view all profiles  |   |
-
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -128,6 +122,7 @@ Project Part 3
 | HostedEventFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | HostedEventViewModel  |
 |   | Contains a view of all the events a user is hosting  |   |
+|   | Navigates when an event is clicked on  | ViewEventFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -139,6 +134,7 @@ Project Part 3
 | EventFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | EventViewModel  |
 |   | Contains a list of all the events a user has signed up for  |   |
+|   | Navigates when an event is clicked on  | ViewEventFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -151,7 +147,6 @@ Project Part 3
 |   | Works with Viewmodel  | NotificationsViewModel  |
 |   | Contains a list of notifications a user has recieved  |   |
 
-
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | NotificationsViewModel  | Works with Fragment  | NotificationsFragment  |
@@ -161,7 +156,6 @@ Project Part 3
 | ProfileFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | ProfileViewModel  |
 |   | Where a user can edit their profile and information  |   |
-
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -181,6 +175,7 @@ Project Part 3
 |---|---|---|
 | ExploreEventFragment  | Works with Viewmodel  | ExploreEventViewModel  |
 |   | Contains events that are listed publicly for a user to join  |   |
+|   | Navigates when an event is clicked on  | ViewEventFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -189,8 +184,11 @@ Project Part 3
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | ViewEventFragment  | Works with Viewmodel  | ViewEventViewModel  |
-|   | When a user clicks on event  |   |
+|   | Accessed when a user clicks on event  |   |
 |   | Displays the information relating to an event  |   |
+|   |   | ExploreEventFragment  |
+|   |   | EventFragment  |
+|   |   | HostedEventFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -200,7 +198,6 @@ Project Part 3
 |---|---|---|
 | IncrementableInt  | Connect 2 different Async function counters  | EventViewModel  |
 |  |   | HostedEventViewModel  |
-
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|

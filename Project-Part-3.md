@@ -10,5 +10,166 @@ Project Part 3
 
 ## CRC Cards
 
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| User  |   | Database  |
+|   |   | UserList  |
+|   |   | QRCheckInApplication  |
+|   |   | MainActivity  |
+|   |   | Event  |
 
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| UserList  |   | User  |
+|   |   | Event  |
+
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| QRCheckInApplication  |   | User  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| Database  |   | User  |
+|   |   | MainActivity  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| MainActivity  |   | AllImagesFragment  |
+|   |   | AllEventsFragment  |
+|   |   | AllProfilesFragment  |
+|   |   | HomeFragement  |
+|   |   | BrowseEventFragment  |
+|   |   | HostedEventFragment  |
+|   |   | EventFragment  |
+|   |   | NotificationsFragment  |
+|   |   | ProfileFragment  |
+|   |   | Database  |
+|   |   | User  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| Event  |   | UserList  |
+|   |   | EventList  |
+|   |   | EventArrayAdaptor  |
+|   |   | ViewEventFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| EventList  |   | Event  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| EventArrayAdaptor  |   | Event  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| AllImagesFragment  |   | MainActivity  |
+|   |   | AllImagesViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| AllImagesViewModel  |   | AllImagesFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| AllEventsFragment  |   | MainActivity  |
+|   |   | AllEventsViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| AllEventsViewModel  |   | AllEventsFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| AllProfilesFragment  |   | MainActivity  |
+|   |   | AllProfilesViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| AllProfilesViewModel  |   | AllProfilesFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| HomeFragment  |   | MainActivity  |
+|   |   | HomeViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| HomeViewModel  |   | HomeFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| BrowseEventFragment  |   | MainActivity  |
+|   |   | BrowseEventViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| BrowseEventViewModel  |   | BrowseEventFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| HostedEventFragment  |   | MainActivity  |
+|   |   | HostedEventViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| HostedEventViewModel  |   | HostedEventFragment  |
+|   |   | IncrementableInt  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| EventFragment  |   | MainActivity  |
+|   |   | EventViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| EventViewModel  |   | EventFragment  |
+|   |   | IncrementableInt  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| NotificationsFragment  |   | MainActivity  |
+|   |   | NotificationsViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| NotificationsViewModel  |   | NotificationsFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| ProfileFragment  |   | MainActivity  |
+|   |   | ProfileViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| CreateEventFragment  |   | CreateEventViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| CreateEventViewModel  |   | CreateEventFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| ExploreEventFragment  |   | ExploreEventViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| ExploreEventViewModel  |   | ExploreEventFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| ViewEventFragment  |   | ViewEventViewModel  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| ViewEventViewModel  |   | ViewEventFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| IncrementableInt  |   | ViewEventFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| QRCodeGenerator  |   |   |
 

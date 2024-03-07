@@ -15,7 +15,7 @@
 |----------|-----------------------------------------------|-------------------|----------|
 |  Brian   |  Admin Menu and qr code generate  |  Admin menu  
 |  Connor  |  
-|  Damon   |  
+|  Damon   |  | UML, CRC Cards, Share QR Code to other apps|
 |  Bennet  |  
 |  Tina    |  
 |  Zane    |  add event to database, location function  |

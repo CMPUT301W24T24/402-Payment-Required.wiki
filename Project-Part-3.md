@@ -17,12 +17,18 @@ Project Part 3
 |   | Is stored globally  | QRCheckInApplication  |
 |   | Interacts with the app  | MainActivity  |
 |   | Checks into an event  | Event  |
+|   | Can enable/disable geolocation tracking  |   |
+|   | Can hold admin privileges  |   |
+|   | Can update their profile picture  |   |
+|   | Can update their personal information  |   |
+
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | UserList  | Stores users  | User  |
 |   | Contained by an event  | Event  |
-
+|   | Can pass a notification to all users in the list  |   |
+|   | Can add/remove users  |   |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -32,6 +38,8 @@ Project Part 3
 |---|---|---|
 | Database  | Fetches users  | User  |
 |   | Interacted with by MainActivity  | MainActivity  |
+|   | Stores all data in relation to events, users, profiles, etc..  |   |
+
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -49,24 +57,35 @@ Project Part 3
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| Event  | The people attending the event  | UserList  |
+| Event  | Contains a list of attendees | UserList  |
 |   | Belongs to a list of all events  | EventList  |
 |   | For displaying event information to the UI  | EventArrayAdaptor  |
 |   | Is viewed in ViewEventFragment  | ViewEventFragment  |
 |   | For generating QR Codes  | QRCodeGenerator  |
+|   | Contains a description, poster  |   |
+|   | Attendance tracked in realtime  |   |
+|   | Can limit max number of attendees  |   |
+|   | Contains location of the event  |   |
+|   | Has a time of creation  |   |
+|   | Has a name  |   |
+|   | Properties can be altered  |   |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | EventList  | Contains all events  | Event  |
+|   | Can add/remove events  |   |
+
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| EventArrayAdaptor  | Connects event informationt to the UI  | Event  |
+| EventArrayAdaptor  | Connects event data to the UI  | Event  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | AllImagesFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | AllImagesViewModel  |
+|   | For an admin to view all profile images  |   |
+
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -76,6 +95,8 @@ Project Part 3
 |---|---|---|
 | AllEventsFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | AllEventsViewModel  |
+|   | For an admin to view every event  |   |
+
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -85,6 +106,8 @@ Project Part 3
 |---|---|---|
 | AllProfilesFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | AllProfilesViewModel  |
+|   | For an admin to view all profiles  |   |
+
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -102,17 +125,9 @@ Project Part 3
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| BrowseEventFragment  | Navigated to from MainActivity  | MainActivity  |
-|   | Works with Viewmodel  | BrowseEventViewModel  |
-
-| Name  | Responsibilities  | Collaborators |
-|---|---|---|
-| BrowseEventViewModel  | Works with fragment  | BrowseEventFragment  |
-
-| Name  | Responsibilities  | Collaborators |
-|---|---|---|
 | HostedEventFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | HostedEventViewModel  |
+|   | Contains a view of all the events a user is hosting  |   |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -123,6 +138,7 @@ Project Part 3
 |---|---|---|
 | EventFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | EventViewModel  |
+|   | Contains a list of all the events a user has signed up for  |   |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -133,6 +149,8 @@ Project Part 3
 |---|---|---|
 | NotificationsFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | NotificationsViewModel  |
+|   | Contains a list of notifications a user has recieved  |   |
+
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -142,6 +160,8 @@ Project Part 3
 |---|---|---|
 | ProfileFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | ProfileViewModel  |
+|   | Where a user can edit their profile and information  |   |
+
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -150,6 +170,8 @@ Project Part 3
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | CreateEventFragment  | Works with Viewmodel  | CreateEventViewModel  |
+|   | Where an event can be created by a host  | HostedEventFragment  |
+|   | Accessed from the HostedEventFragment  |   |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -158,6 +180,7 @@ Project Part 3
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | ExploreEventFragment  | Works with Viewmodel  | ExploreEventViewModel  |
+|   | Contains events that are listed publicly for a user to join  |   |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -166,6 +189,8 @@ Project Part 3
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | ViewEventFragment  | Works with Viewmodel  | ViewEventViewModel  |
+|   | When a user clicks on event  |   |
+|   | Displays the information relating to an event  |   |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|

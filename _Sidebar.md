@@ -10,10 +10,11 @@ Create an event management system where attendees check in using QR codes on the
 >- Code Base of Prototype
 >- Code Documentation
 >- Test Cases
->- Object-Oriented Design
->- Product Backlog
->- User Interface Mockups and Storyboard Sequences
->- Sprint Planning and Reviews
+>- Object-Oriented Design [UML](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Part-3#uml)
+>- Product [Backlog](https://github.com/orgs/CMPUT301W24T24/projects/2)
+>- User Interface [Mockups](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Part-3#mockup) and [Storyboard](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Part-3#storyboard) Sequences
+>- [CRC Cards](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Part-3#crc-cards)
+>- [Sprint Planning and Reviews](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Planning#weekly-sprint)
 >- Demonstration
 
 

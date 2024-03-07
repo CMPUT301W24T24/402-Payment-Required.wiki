@@ -189,6 +189,7 @@ Project Part 3
 |   |   | ExploreEventFragment  |
 |   |   | EventFragment  |
 |   |   | HostedEventFragment  |
+|  | The event being displayed | Event |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|

@@ -184,10 +184,8 @@ Project Part 3
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | ViewEventFragment  | Works with Viewmodel  | ViewEventViewModel  |
-|   | Accessed when a user clicks on event  |   |
-|   | Displays the information relating to an event  |   |
-|   |   | ExploreEventFragment  |
-|   |   | EventFragment  |
+|   | Accessed when a user clicks on event  | ExploreEventFragment  |
+|   | Displays the information relating to an event  | EventFragment  |
 |   |   | HostedEventFragment  |
 |  | The event being displayed | Event |
 

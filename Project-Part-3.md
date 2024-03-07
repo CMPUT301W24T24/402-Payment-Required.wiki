@@ -12,30 +12,30 @@ Project Part 3
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| User  |   | Database  |
-|   |   | UserList  |
-|   |   | QRCheckInApplication  |
-|   |   | MainActivity  |
-|   |   | Event  |
+| User  | Is fetched by Database  | Database  |
+|   | Stored in UserList  | UserList  |
+|   | Is stored globally  | QRCheckInApplication  |
+|   | Interacts with the app  | MainActivity  |
+|   | Checks into an event  | Event  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| UserList  |   | User  |
-|   |   | Event  |
+| UserList  | Stores users  | User  |
+|   | Contained by an event  | Event  |
 
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| QRCheckInApplication  |   | User  |
+| QRCheckInApplication  | Stores current user globally  | User  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| Database  |   | User  |
-|   |   | MainActivity  |
+| Database  | Fetches users  | User  |
+|   | Interacted with by MainActivity  | MainActivity  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| MainActivity  |   | AllImagesFragment  |
+| MainActivity  | Navigate to other fragments using the sidebar  | AllImagesFragment  |
 |   |   | AllEventsFragment  |
 |   |   | AllProfilesFragment  |
 |   |   | HomeFragement  |
@@ -44,132 +44,140 @@ Project Part 3
 |   |   | EventFragment  |
 |   |   | NotificationsFragment  |
 |   |   | ProfileFragment  |
-|   |   | Database  |
-|   |   | User  |
+|   | Interacts with the database to fetch user  | Database  |
+|   | The current user using the app  | User  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| Event  |   | UserList  |
-|   |   | EventList  |
-|   |   | EventArrayAdaptor  |
-|   |   | ViewEventFragment  |
+| Event  | The people attending the event  | UserList  |
+|   | Belongs to a list of all events  | EventList  |
+|   | For displaying event information to the UI  | EventArrayAdaptor  |
+|   | Is viewed in ViewEventFragment  | ViewEventFragment  |
+|   | For generating QR Codes  | QRCodeGenerator  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| EventList  |   | Event  |
+| EventList  | Contains all events  | Event  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| EventArrayAdaptor  |   | Event  |
+| EventArrayAdaptor  | Connects event informationt to the UI  | Event  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| AllImagesFragment  |   | MainActivity  |
-|   |   | AllImagesViewModel  |
+| AllImagesFragment  | Navigated to from MainActivity  | MainActivity  |
+|   | Works with Viewmodel  | AllImagesViewModel  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| AllImagesViewModel  |   | AllImagesFragment  |
+| AllImagesViewModel  | Works with Fragment  | AllImagesFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| AllEventsFragment  |   | MainActivity  |
-|   |   | AllEventsViewModel  |
+| AllEventsFragment  | Navigated to from MainActivity  | MainActivity  |
+|   | Works with Viewmodel  | AllEventsViewModel  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| AllEventsViewModel  |   | AllEventsFragment  |
+| AllEventsViewModel  | Works with Fragment  | AllEventsFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| AllProfilesFragment  |   | MainActivity  |
-|   |   | AllProfilesViewModel  |
+| AllProfilesFragment  | Navigated to from MainActivity  | MainActivity  |
+|   | Works with Viewmodel  | AllProfilesViewModel  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| AllProfilesViewModel  |   | AllProfilesFragment  |
+| AllProfilesViewModel  | Works with Fragment  | AllProfilesFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| HomeFragment  |   | MainActivity  |
-|   |   | HomeViewModel  |
+| HomeFragment  | Navigated to from MainActivity  | MainActivity  |
+|   | Works with Viewmodel  | HomeViewModel  |
+|   | Contains the QR Code Scanner  |  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| HomeViewModel  |   | HomeFragment  |
+| HomeViewModel  | Works with Fragment  | HomeFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| BrowseEventFragment  |   | MainActivity  |
-|   |   | BrowseEventViewModel  |
+| BrowseEventFragment  | Navigated to from MainActivity  | MainActivity  |
+|   | Works with Viewmodel  | BrowseEventViewModel  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| BrowseEventViewModel  |   | BrowseEventFragment  |
+| BrowseEventViewModel  | Works with fragment  | BrowseEventFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| HostedEventFragment  |   | MainActivity  |
-|   |   | HostedEventViewModel  |
+| HostedEventFragment  | Navigated to from MainActivity  | MainActivity  |
+|   | Works with Viewmodel  | HostedEventViewModel  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| HostedEventViewModel  |   | HostedEventFragment  |
+| HostedEventViewModel  | Works with Fragment  | HostedEventFragment  |
 |   |   | IncrementableInt  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| EventFragment  |   | MainActivity  |
-|   |   | EventViewModel  |
+| EventFragment  | Navigated to from MainActivity  | MainActivity  |
+|   | Works with Viewmodel  | EventViewModel  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| EventViewModel  |   | EventFragment  |
-|   |   | IncrementableInt  |
+| EventViewModel  | Works with fragment  | EventFragment  |
+|   |    | IncrementableInt  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| NotificationsFragment  |   | MainActivity  |
-|   |   | NotificationsViewModel  |
+| NotificationsFragment  | Navigated to from MainActivity  | MainActivity  |
+|   | Works with Viewmodel  | NotificationsViewModel  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| NotificationsViewModel  |   | NotificationsFragment  |
+| NotificationsViewModel  | Works with Fragment  | NotificationsFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| ProfileFragment  |   | MainActivity  |
-|   |   | ProfileViewModel  |
+| ProfileFragment  | Navigated to from MainActivity  | MainActivity  |
+|   | Works with Viewmodel  | ProfileViewModel  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| CreateEventFragment  |   | CreateEventViewModel  |
+| ProfileViewModel | Works with Fragment  | ProfileFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| CreateEventViewModel  |   | CreateEventFragment  |
+| CreateEventFragment  | Works with Viewmodel  | CreateEventViewModel  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| ExploreEventFragment  |   | ExploreEventViewModel  |
+| CreateEventViewModel  | Works with Fragment  | CreateEventFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| ExploreEventViewModel  |   | ExploreEventFragment  |
+| ExploreEventFragment  | Works with Viewmodel  | ExploreEventViewModel  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| ViewEventFragment  |   | ViewEventViewModel  |
+| ExploreEventViewModel  | Works with Fragment  | ExploreEventFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| ViewEventViewModel  |   | ViewEventFragment  |
+| ViewEventFragment  | Works with Viewmodel  | ViewEventViewModel  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| IncrementableInt  |   | ViewEventFragment  |
+| ViewEventViewModel  | Works with Fragment  | ViewEventFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| QRCodeGenerator  |   |   |
+| IncrementableInt  | Connect 2 different Async function counters  | EventViewModel  |
+|  |   | HostedEventViewModel  |
+
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| QRCodeGenerator  | Generates a QR code for an event  | Event  |
 

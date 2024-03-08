@@ -51,6 +51,7 @@ Found in "Issues" tab
 | Database  | Fetches users  | User  |
 |   | Interacted with by MainActivity  | MainActivity  |
 |   | Stores all data in relation to events, users, profiles, etc..  |   |
+|   | Fetches events | Event |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -58,7 +59,7 @@ Found in "Issues" tab
 |   |   | AllEventsFragment  |
 |   |   | AllProfilesFragment  |
 |   |   | HomeFragement  |
-|   |   | BrowseEventFragment  |
+|   |   | ExploreEventFragment  |
 |   |   | HostedEventFragment  |
 |   |   | EventFragment  |
 |   |   | NotificationsFragment  |
@@ -140,7 +141,6 @@ Found in "Issues" tab
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | HostedEventViewModel  | Works with Fragment  | HostedEventFragment  |
-|   |   | IncrementableInt  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -152,7 +152,6 @@ Found in "Issues" tab
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | EventViewModel  | Works with fragment  | EventFragment  |
-|   |    | IncrementableInt  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -208,10 +207,18 @@ Found in "Issues" tab
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| IncrementableInt  | Connect 2 different Async function counters  | EventViewModel  |
-|  |   | HostedEventViewModel  |
+| QRCodeGenerator  | Generates a QR code for an event  | Event  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| QRCodeGenerator  | Generates a QR code for an event  | Event  |
+| EditEventFragment | Navigated to from hosted events | HostedEventFragment |
+|  | Works with view model | EditEventViewModel |
+|  | For editing the details of an event |  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| EditEventFragment | Works with fragment | EditEventFragment |
+
+
+
 

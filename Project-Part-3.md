@@ -9,6 +9,7 @@ Pushed some of the User stories to the final checkpoint instead of mid-way
 Found in "Issues" tab
 
 ## Sprint Planning + Review
+[Weekly Sprint](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Planning#weekly-sprint)
 
 ## Storyboard
 ![Storyboard](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99700833/c9ab0a72-0560-404c-a0b6-7b69632d75a1)

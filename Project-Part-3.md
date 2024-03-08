@@ -15,7 +15,8 @@ Found in "Issues" tab
 ![Storyboard](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99700833/c9ab0a72-0560-404c-a0b6-7b69632d75a1)
 
 ## Mockup
-![Mockup](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99700833/8a19be1d-dff3-4260-8ebe-bf309e335c03)
+![Storyboard (1)](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99107346/696e109b-721d-4946-ad44-7ef89d40edc8)
+
 
 ## UML
 ![UML](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/118462413/5a7f1e9f-3354-4aaa-a6f5-01dfabf45261)

@@ -12,7 +12,8 @@ Found in "Issues" tab
 [Weekly Sprint](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Planning#weekly-sprint)
 
 ## Storyboard
-![Storyboard](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99700833/c9ab0a72-0560-404c-a0b6-7b69632d75a1)
+![Storyboard (2)](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99107346/968f079f-fe10-4c26-bb59-93d205dbc6ff)
+
 
 ## Mockup
 ![Storyboard (1)](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99107346/696e109b-721d-4946-ad44-7ef89d40edc8)

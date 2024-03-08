@@ -14,7 +14,7 @@
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
 |  Brian   |  Admin Menu and qr code generate              |  Admin menu, Events Pages list view      |  Finished planned  |
-|  Connor  |  Notification page, send notification, hope to finish mockup |  Finished most of the notifications      |
+|  Connor  |  Notification page, send notification, hope to finish mockup |  Finished push notifications      |
 |  Damon   |  UML, CRC Cards, Share QR Code to other apps  |
 |  Bennet  |  Create Event page                            |  Create Event Page                       |  Need to add mapview |
 |  Tina    |  

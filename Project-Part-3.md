@@ -5,7 +5,7 @@ Project Part 3
 ## Javadoc
 
 ## Backlog
-![Backlog](https://github.com/orgs/CMPUT301W24T24/projects/2/views/5)
+Found in "Issues" tab
 
 ## Sprint Planning + Review
 

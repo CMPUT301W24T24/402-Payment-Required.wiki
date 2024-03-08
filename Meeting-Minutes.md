@@ -86,3 +86,65 @@
 - General:
   - CRC Cards give a place to start coding. If you realize the class is unimplementable that when you change the CRC Cards to reflect something implementable. 
   - The boringest submission deadline is part 2
+
+##Feb 22 2024:
+UML:
+Zane and Damon
+Using figma
+
+Storyboard and Mockup:
+Update Storyboard and mockup based on updated specs 
+Connor and Bennet
+Done within a week
+
+Backlog:
+By today maybe late tomorrow (feb 23)
+
+Coding: 
+Get started with navigation
+Event page
+Basic app
+User page
+API’s (qr code and maps)
+
+##Feb 29 2024:
+Sprint: arbitrary time set up to check whether deadlines are met (meeting up some time) 
+eg) sprint 1, sprint 2, etc.
+Keep an eye on the discussion forum 
+Instructor explains in the discussion form -> expect to follow what the instructor clarifies
+Neel mark about the general view instead of the specifics
+Make sure to stay on top of everything
+Individual marks will not be included other than in the peer review feedback
+For the half-way checkpoint, get as much as you can done -> don’t leave it all the way to the final 
+Make sure user stories are working properties. Think all of it through (error handling)
+User stories are often tied together
+Make sure classes are properly working by halfway checkpoint
+Test cases quality: not too big of the requirement for part 3 (think of edge cases)
+In a function (a>b), include all the three cases (less, greater, and equal)
+Don’t need them for opening the application
+How to verify:
+Has Component method
+Testing for different branches: 
+Big functions: merge
+Check the main branch to see whether it works 
+Check together if two people working on two components that interact together
+Github workflows make life easier. Runs tests and ensures the app is running correctly	
+Update the backlog before the deadline
+New story boards (make sure we have them)
+Focus on coding more than planning
+Better for learn new materials
+Can always update 
+Having a bug is better than having code
+
+##March 7 2024:
+Mark the database as done
+Can push admin responsibilities to the back (full checkpoint)
+Unit testing and UI testing 
+Explored event:
+Break down into the subtasks
+Profile picture:
+Convert image to a long string (Bit-64) -> has been done for the image storage in Firestore
+To get a picture: add a functionality to upload a picture
+Implement the Git hub work flow
+Write down the weekly sprint 
+

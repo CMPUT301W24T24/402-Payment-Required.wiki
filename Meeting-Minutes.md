@@ -87,7 +87,7 @@
   - CRC Cards give a place to start coding. If you realize the class is unimplementable that when you change the CRC Cards to reflect something implementable. 
   - The boringest submission deadline is part 2
 
-##Feb 22 2024:
+## Feb 22 2024:
 UML:
 Zane and Damon
 Using figma
@@ -136,7 +136,7 @@ Better for learn new materials
 Can always update 
 Having a bug is better than having code
 
-##March 7 2024:
+## March 7 2024:
 Mark the database as done
 Can push admin responsibilities to the back (full checkpoint)
 Unit testing and UI testing 

@@ -18,7 +18,7 @@ Found in "Issues" tab
 ![Mockup](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99700833/8a19be1d-dff3-4260-8ebe-bf309e335c03)
 
 ## UML
-![UML](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/118462413/8ae85db5-a644-47ce-bdd8-294b10451389)
+![UML](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/118462413/5a7f1e9f-3354-4aaa-a6f5-01dfabf45261)
 
 
 ## CRC Cards

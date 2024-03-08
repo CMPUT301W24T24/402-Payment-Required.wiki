@@ -15,7 +15,7 @@
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
 |  Brian   |  Admin Menu and qr code generate              |  Admin menu, Events Pages list view      |  Finished planned  |
 |  Connor  |  Notification page, send notification, hope to finish mockup |  Finished push notifications      |
-|  Damon   |  UML, CRC Cards, Share QR Code to other apps  |
+|  Damon   |  UML, CRC Cards, Share QR Code to other apps  | UML, CRC Cards |
 |  Bennet  |  Create Event page                            |  Create Event Page                       |  Need to add mapview |
 |  Tina    |  create the edit event                        |  create the edit event                   |  Need to test with the export buttons| 
 |  Zane    |  add event to database, location function     |  Finished scanning qr code for check in  |

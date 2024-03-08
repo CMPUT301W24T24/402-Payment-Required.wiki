@@ -107,7 +107,7 @@ Basic app
 User page
 API’s (qr code and maps)
 
-##Feb 29 2024:
+## Feb 29 2024:
 Sprint: arbitrary time set up to check whether deadlines are met (meeting up some time) 
 eg) sprint 1, sprint 2, etc.
 Keep an eye on the discussion forum 

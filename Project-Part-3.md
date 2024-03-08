@@ -1,6 +1,7 @@
 Project Part 3
 
 ## Addressing TA Feedback
+Pushed some of the User stories to the final checkpoint instead of mid-way
 
 ## Javadoc
 

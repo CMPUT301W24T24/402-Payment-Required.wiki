@@ -7,7 +7,7 @@
 |  Connor  |  Update storyboard and seq and Notifications | notification view list
 |  Damon   |  UML  | base classes
 |  Bennet  |  Update storyboard and seq  |  storyboard update  |
-|  Tina    |  Update storyboard
+|  Tina    |  Update storyboard       |  Create UI for profile edit|
 |  Zane    |  UML  |  QR code scanner, event class set up  |
 
 ### Feb-29 - Mar-7

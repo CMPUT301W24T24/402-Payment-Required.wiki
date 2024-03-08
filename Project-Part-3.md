@@ -4,6 +4,7 @@ Project Part 3
 Pushed some of the User stories to the final checkpoint instead of mid-way
 
 ## Javadoc
+https://github.com/CMPUT301W24T24/402-Payment-Required/blob/main/doc/index.html
 
 ## Backlog
 Found in "Issues" tab

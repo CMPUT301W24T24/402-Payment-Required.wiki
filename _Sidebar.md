@@ -6,7 +6,7 @@ Create an event management system where attendees check in using QR codes on the
 **Deadline**:
 >Friday, 8 March 2024, 4:00 PM
 
-**Todo:**
+**Things Due:**
 >- Code Base of Prototype
 >- Code Documentation
 >- Test Cases

@@ -17,5 +17,5 @@
 |  Connor  |  Notification page, send notification, hope to finish mockup |  Finished push notifications      |
 |  Damon   |  UML, CRC Cards, Share QR Code to other apps  |
 |  Bennet  |  Create Event page                            |  Create Event Page                       |  Need to add mapview |
-|  Tina    |  create the edit event
+|  Tina    |  create the edit event                        |  create the edit event                   |  Need to test with the export buttons| 
 |  Zane    |  add event to database, location function     |  Finished scanning qr code for check in  |

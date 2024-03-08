@@ -4,7 +4,7 @@
 |  Name    |  Plan to do                                   |  What's Finished  |  Review  |
 |----------|-----------------------------------------------|-------------------|----------|
 |  Brian   |  Menu  |  Main drawer menu for users, the database for user login, and profile picture fetch, UI for event list  |  Still need to finish menu for admin  |
-|  Connor  |  Update storyboard and seq and Notifications
+|  Connor  |  Update storyboard and seq and Notifications | notification view list
 |  Damon   |  UML  | base classes
 |  Bennet  |  Update storyboard and seq  |  storyboard update  |
 |  Tina    |  Update storyboard
@@ -17,5 +17,5 @@
 |  Connor  |  Notification page, send notification, hope to finish mockup |  Finished push notifications      |
 |  Damon   |  UML, CRC Cards, Share QR Code to other apps  |
 |  Bennet  |  Create Event page                            |  Create Event Page                       |  Need to add mapview |
-|  Tina    |  
+|  Tina    |  create the edit event
 |  Zane    |  add event to database, location function     |  Finished scanning qr code for check in  |

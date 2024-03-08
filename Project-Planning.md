@@ -11,11 +11,11 @@
 |  Zane    |  UML  |  QR code scanner, event class set up  |
 
 ### Feb-29 - Mar-7
-|  Name    |  Plan to do                                   |  What's Finished  |  Review  |
-|----------|-----------------------------------------------|-------------------|----------|
-|  Brian   |  Admin Menu and qr code generate  |  Admin menu  
-|  Connor  |  
-|  Damon   |  | UML, CRC Cards, Share QR Code to other apps|
+|  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
+|----------|-----------------------------------------------|------------------------------------------|--------------------|
+|  Brian   |  Admin Menu and qr code generate              |  Admin menu, Events Pages list view      |  Finished planned  |
+|  Connor  |  Notification page                            |  Finished most of the notifications      |
+|  Damon   |  UML, CRC Cards, Share QR Code to other apps  |
 |  Bennet  |  
 |  Tina    |  
-|  Zane    |  add event to database, location function  |
+|  Zane    |  add event to database, location function     |  Finished scanning qr code for check in  |

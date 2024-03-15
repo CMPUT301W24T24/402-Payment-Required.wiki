@@ -19,3 +19,13 @@
 |  Bennet  |  Create Event page                            |  Create Event Page                       |  Need to add mapview |
 |  Tina    |  create the edit event                        |  create the edit event                   |  Need to test with the export buttons| 
 |  Zane    |  add event to database, location function     |  Finished scanning qr code for check in  |
+
+### Mar-14 - Mar-21
+|  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
+|----------|-----------------------------------------------|------------------------------------------|--------------------|
+|  Brian   |  US 02.05.01  |  US 02.05.01
+|  Connor  |  US 01.05.01, US 01.11.01
+|  Damon   |  US 01.06.01 (fix), Update UML
+|  Bennet  |  US 01.10.01
+|  Tina    |  Showing the map (openstree api)
+|  Zane    |  Geo location locking checkin

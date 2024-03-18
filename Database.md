@@ -12,7 +12,7 @@
 
 ### Events
 | *id*   | host      | name     | description   | posterRef   | time                    | location                                  | location_geo_lat | location_geo_long | checkin_id  | checkin_qr    | promote_id  | event_qr  | geo     |  limit  | checkin_amt  |
-|--------|-----------|----------|---------------|-------------|-------------------------|-------------------------------------------|------------------|-------------------|-------------|---------------|-------------|-----------|---------|---------|
+|--------|-----------|----------|---------------|-------------|-------------------------|-------------------------------------------|------------------|-------------------|-------------|---------------|-------------|-----------|---------|---------|---------|
 | String | Reference | String   | String        | String      | Date and time           | String                                    | Float            | Float             | String      | String        | String      | String    | Boolean | Integer | Integer |
 | tata   | id_aa     | myevent1 | This is event | poster1.png | 2024-01-01 10:23:00 MST | Engineering Teaching and Learning Complex | 53.5271          | -113.5289         | wadw 11     | checkin.png   | 113134      | event.png | true    | -1      | 31 |
 

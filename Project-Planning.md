@@ -24,7 +24,7 @@
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
 |  Brian   |  US 02.05.01  |  US 02.05.01
-|  Connor  |  US 01.05.01, US 01.11.01, polish notifications
+|  Connor  |  US 01.05.01, US 01.11.01, polish notifications | US 01.05.01, US 01.11.01, polish notifications 
 |  Damon   |  US 01.06.01 (fix), Update UML | US 01.06.01 | Working on uploading and removing images for profiles and events |
 |  Bennet  |  US 01.10.01
 |  Tina    |  Showing the map (openstree api)

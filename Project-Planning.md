@@ -27,7 +27,7 @@
 |  Connor  |  US 01.05.01, US 01.11.01, polish notifications | US 01.05.01, US 01.11.01, polish notifications 
 |  Damon   |  US 01.06.01 (fix), Update UML | US 01.06.01 | Working on uploading and removing images for profiles and events |
 |  Bennet  |  US 01.10.01 | US 01.10.01| Finish Test Cases |
-|  Tina    |  Showing the map (openstree api)
+|  Tina    |  Showing the map (openstree api).            |  
 |  Zane    |  Geo location locking checkin
 
 ### Mar-21 - Mar-28
@@ -37,5 +37,5 @@
 |  Connor  |  fix bug with notifications, create test cases | 
 |  Damon   | US 02.02.01 (fix), US 01.04.01, US 02.02.02 |
 |  Bennet  | US 01.09.01 and US 01.02.01 | | |
-|  Tina    |  
+|  Tina    | Admin browse profiles, delete profile |
 |  Zane    |  

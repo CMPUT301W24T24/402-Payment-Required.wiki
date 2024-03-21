@@ -34,7 +34,7 @@
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
 |  Brian   |  
-|  Connor  |  
+|  Connor  |  fix bug with notifications, create test cases | 
 |  Damon   | US 02.02.01 (fix), US 01.04.01, US 02.02.02 |
 |  Bennet  |  
 |  Tina    |  

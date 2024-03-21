@@ -36,6 +36,6 @@
 |  Brian   |  Admin browse image, delete image
 |  Connor  |  fix bug with notifications, create test cases | 
 |  Damon   | US 02.02.01 (fix), US 01.04.01, US 02.02.02 |
-|  Bennet  |  
+|  Bennet  | US 01.09.01 and US 01.02.01 | | |
 |  Tina    |  
 |  Zane    |  

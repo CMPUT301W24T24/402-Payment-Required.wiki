@@ -49,3 +49,13 @@
 |  Bennet  |
 |  Tina    |
 |  Zane    |  
+
+### Apr-4 - Apr-8 FINAL WEEK
+|  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
+|----------|-----------------------------------------------|------------------------------------------|--------------------|
+|  Brian   |
+|  Connor  |
+|  Damon   |
+|  Bennet  |
+|  Tina    |
+|  Zane    |  

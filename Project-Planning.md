@@ -34,7 +34,7 @@
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
 |  Brian   |  Admin browse image, delete image
-|  Connor  |  fix bug with notifications, create test cases | 
+|  Connor  |  fix bug with notifications, create test cases | fixed bug with notifications & bug with milestone reaching
 |  Damon   | US 02.02.01 (fix), US 01.04.01, US 02.02.02 |
 |  Bennet  | US 01.09.01 and US 01.02.01 | | |
 |  Tina    | Admin browse profiles, delete profile |

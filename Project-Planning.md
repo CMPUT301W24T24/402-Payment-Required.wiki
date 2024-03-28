@@ -39,3 +39,13 @@
 |  Bennet  | US 01.09.01 and US 01.02.01 | | |
 |  Tina    | Admin browse profiles, delete profile |
 |  Zane    |  
+
+### Mar-28 - Apr-4
+|  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
+|----------|-----------------------------------------------|------------------------------------------|--------------------|
+|  Brian   |
+|  Connor  |
+|  Damon   |
+|  Bennet  |
+|  Tina    |
+|  Zane    |  

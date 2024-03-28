@@ -44,7 +44,7 @@
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
 |  Brian   |
-|  Connor  |
+|  Connor  | Test cases
 |  Damon   |
 |  Bennet  |
 |  Tina    |

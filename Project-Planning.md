@@ -44,7 +44,7 @@
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
 |  Brian   |
-|  Connor  | Test cases
+|  Connor  | Test cases | some tests
 |  Damon   |
 |  Bennet  |
 |  Tina    |
@@ -54,7 +54,7 @@
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
 |  Brian   |
-|  Connor  |
+|  Connor  | more tests, diagrams
 |  Damon   |
 |  Bennet  |
 |  Tina    |

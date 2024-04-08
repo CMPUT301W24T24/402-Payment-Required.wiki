@@ -101,11 +101,11 @@ Backlog:
 By today maybe late tomorrow (feb 23)
 
 Coding: 
-Get started with navigation
-Event page
-Basic app
-User page
-API’s (qr code and maps)
+- Get started with navigation
+- Event page
+- Basic app
+- User page
+- API’s (qr code and maps)
 
 ## Feb 29 2024:
 Sprint: arbitrary time set up to check whether deadlines are met (meeting up some time) 

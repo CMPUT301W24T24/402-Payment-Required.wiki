@@ -53,7 +53,7 @@
 ### Apr-4 - Apr-8 FINAL WEEK
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
-|  Brian   | Bug fixing | Tons of Bug fixing, view profile for check in and attendee list, Search function for all events, all profile, explore event, validation for IDs, Update to create new profile if not exist
+|  Brian   | Bug fixing | Tons of Bug fixing, view profile for check in and attendee list, Search function for all events, all profile, explore event, validation for IDs, Update to create new profile if not exist. Javadoc
 |  Connor  | more tests, diagrams | finished my tests and updated storyboard and mockup diagrams
 |  Damon   | UML, CRC, bug test (if time permits) | UML, CRC | 
 |  Bennet  | Add test cases | | |

@@ -38,7 +38,7 @@
 |  Damon   | US 02.02.01 (fix), US 01.04.01, US 02.02.02 | US 02.02.02 | Need to fix profile picture compression
 |  Bennet  | US 01.09.01 and US 01.02.01 | US 01.09.01 | still have to finish US 01.02.01 |
 |  Tina    | Admin browse profiles, delete profile |
-|  Zane    |  
+|  Zane    | Finishing geolocation and starting mapping with OSM | Ended up taking over OSM entirely from tina, finished and tested all base functions of geolocation, but still missing location setting in events to finish.
 
 ### Mar-28 - Apr-4
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |

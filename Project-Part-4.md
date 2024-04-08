@@ -27,10 +27,10 @@ Project Part 3
 |   | Is stored globally  | QRCheckInApplication  |
 |   | Interacts with the app  | MainActivity  |
 |   | Checks into an event  | Event  |
-|   | Can enable/disable geolocation tracking  |   |
-|   | Can hold admin privileges  |   |
-|   | Can update their profile picture  |   |
-|   | Can update their personal information  |   |
+|   | Can enable/disable geolocation tracking  | ProfileArrayAdaptor  |
+|   | Can hold admin privileges  | UserArrayAdaptor  |
+|   | Can update their profile picture  | ImageUserArrayAdaptor  |
+|   | Can update their personal information  | DeleteImageFragment  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -74,7 +74,7 @@ Project Part 3
 |   | For generating QR Codes  | QRCodeGenerator  |
 |   | Contains a description, poster  | DeleteEventFragment  |
 |   | Attendance tracked in realtime  | ImageEventArrayAdaptor  |
-|   | Can limit max number of attendees  |   |
+|   | Can limit max number of attendees  | DeleteEventFragment  |
 |   | Contains location of the event  |   |
 |   | Has a time of creation  |   |
 |   | Has a name  |   |
@@ -98,6 +98,41 @@ Project Part 3
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | AllImagesViewModel  | Works with Fragment  | AllImagesFragment  |
+| Name  | Responsibilities  | Collaborators |
+
+|---|---|---|
+| CreateNotificationsFragment  | Navigated to from EditEvent  | EditEventFragment  |
+|   | Works with Viewmodel  | CreateNotificationsViewModel  |
+|   | For sending notifications to attendees  |   |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| CreateNotificationsViewModel  | Works with Fragment  | CreateNotificationsFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| AttendeesSignedUpFragment  | Navigated to from EditEvent  | EditEventFragment  |
+|   | Works with Viewmodel  | AttendeesSignedUpViewModel  |
+|   | For viewing the attendees who are signed up to an event  |   |
+|   | Navigate to ViewProfile | ViewProfileFragment  |
+
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| AttendeesSignedUpViewModel  | Works with Fragment  | AttendeesSignedUpFragment  |
+|   |  | User  |
+
+|---|---|---|
+| AttendeesCheckedInFragment  | Navigated to from EditEvent  | EditEventFragment  |
+|   | Works with Viewmodel  | AttendeesCheckedInViewModel  |
+|   | For viewing who has checked into an event  |   |
+|   | Navigate to ViewProfile | ViewProfileFragment  |
+
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| AttendeesCheckedInViewModel  | Works with Fragment  | AttendeesCheckedInFragment  |
+|   |   | User  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -113,7 +148,8 @@ Project Part 3
 |---|---|---|
 | AllProfilesFragment  | Navigated to from MainActivity  | MainActivity  |
 |   | Works with Viewmodel  | AllProfilesViewModel  |
-|   | For an admin to view all profiles  |   |
+|   | For an admin to view all profiles  | Database  |
+|   |  | ProfileArrayAdaptor  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -154,12 +190,14 @@ Project Part 3
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | NotificationsFragment  | Navigated to from MainActivity  | MainActivity  |
-|   | Works with Viewmodel  | NotificationsViewModel  |
-|   | Contains a list of notifications a user has recieved  |   |
+|   |   | Notification  |
+|   | Contains a list of notifications a user has recieved  | NotificationArrayAdapter  |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
-| NotificationsViewModel  | Works with Fragment  | NotificationsFragment  |
+| Notification  | Contains message and time properties  | NotificationArrayAdapter  |
+|   | Relates to a specific event | NotificationsFragment  |
+|   | Get delivered to users attending the event  |   |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
@@ -211,11 +249,70 @@ Project Part 3
 |---|---|---|
 | EditEventFragment | Navigated to from hosted events | HostedEventFragment |
 |  | Works with view model | EditEventViewModel |
-|  | For editing the details of an event |  |
+|  | For editing the details of an event | CreateNotificationsFragment |
+|  | Navigates to attendee information | AttendeesSignedUpFragment |
+|  | Navigates to creating notifications | AttendeesCheckedInFragment |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | EditEventFragment | Works with fragment | EditEventFragment |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| NotificationArrayAdaptor  | Connects notification data to the UI  | Notification  |
+|   |  | NotificationsFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| ImageUserArrayAdaptor  | Connects user image data to the UI  | User  |
+|   |  | DeleteImageFragment  |
+
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| ImageEventArrayAdaptor  | Connects event image data to the UI  | Event |
+|   |  | DeleteImageFragment  |
+
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| ProfileArrayAdaptor  | Connects user profile data to the UI  | User  |
+|   |  | AllProfilesFragment  |
+
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| UserArrayAdaptor  | Connects user data to the UI  | User  |
+|   |  | AttendeesCheckedInViewModel  |
+|   |  | AttendeesSignedUpViewModel  |
+
+
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| DeleteEventFragment  | The event being deleted  | Event  |
+|   | For deleting events |   |
+|   | Navigated to from all events  | AllEventsFragment  |
+
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| DeleteImageFragment  | For deleting images | User  |
+|   | Can delete a User or Event image | Event   |
+|   |  | ImagesEventArrayAdaptor  |
+|   |  | ImagesUserArrayAdaptor  |
+|   | Navigated to from all images | AllImagesFragment  |
+
+| Name  | Responsibilities  | Collaborators |
+|---|---|---|
+| ViewProfileFragment  |   | User  |
+|   | For a user to view another user's profile |   |
+|   | Navigated to from all attendee information  | AttendeesSignedUpFragment  |   |   | AttendeesCheckedInFragment  |
+
+
+
+
+
 
 
 

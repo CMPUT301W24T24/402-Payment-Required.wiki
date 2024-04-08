@@ -2,6 +2,12 @@ Project Part 4
 
 ## Addressing TA Feedback
 
+User stories have all been completed.
+
+More tests were added that are smaller and fixed the "big test" so that it ends with a check
+
+We fixed the Codebase to be in sync with the UML. Unused classes were deleted from Codebase and removed from UML and UML was added for previously UML-less objects.
+
 ## Javadoc
 
 ## Backlog

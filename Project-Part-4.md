@@ -112,7 +112,6 @@ https://www.figma.com/file/GjcKufK7yEs0ZrcwtTRHWa/Project-UML-Diagram?type=white
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | AllImagesViewModel  | Works with Fragment  | AllImagesFragment  |
-| Name  | Responsibilities  | Collaborators |
 
 | Name  | Responsibilities  | Collaborators |
 |---|---|---|

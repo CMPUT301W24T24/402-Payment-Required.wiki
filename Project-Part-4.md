@@ -12,7 +12,7 @@ We fixed the Codebase to be in sync with the UML. Unused classes were deleted fr
 
 ## Backlog
 
-Found in "Issues" tab
+Found in "Issues" tab and project board
 
 ## Sprint Planning + Review
 [Weekly Sprint](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Planning#weekly-sprint)

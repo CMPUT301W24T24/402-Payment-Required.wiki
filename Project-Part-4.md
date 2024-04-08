@@ -26,11 +26,9 @@ Found in "Issues" tab
 ![Storyboard](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99107346/0a35ab9b-c806-4f1b-9163-5dbee3c7ee26)
 
 ## UML
-![row-1-column-1](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/118462413/b99cf4c7-4d8b-4eda-81e7-3695dd605295)
-![row-2-column-1](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/118462413/7cbf9e63-1ae9-4084-b859-55cae89a73ab)
 
 <img width="16384" alt="Project UML Diagram (1)" src="https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99107346/120e30f4-c186-489c-855a-a259e794a48d">
-
+https://www.figma.com/file/GjcKufK7yEs0ZrcwtTRHWa/Project-UML-Diagram?type=whiteboard&node-id=1-1017&t=uvBznVGdL6qCs1ol-0
 
 ## CRC Cards
 

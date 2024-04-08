@@ -18,6 +18,8 @@ Project Part 4
 ![Storyboard](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99107346/0a35ab9b-c806-4f1b-9163-5dbee3c7ee26)
 
 ## UML
+![UML](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/118462413/f95186d8-3aa6-4768-9412-21b3c4e84b3d)
+
 
 ## CRC Cards
 | Name  | Responsibilities  | Collaborators |

@@ -18,7 +18,7 @@
 |  Damon   |  UML, CRC Cards, Share QR Code to other apps  | UML, CRC Cards |
 |  Bennet  |  Create Event page                            |  Create Event Page                       |  Need to add mapview |
 |  Tina    |  create the edit event                        |  create the edit event                   |  Need to test with the export buttons| 
-|  Zane    |  add event to database, location function     |  Finished scanning qr code for check in  |
+|  Zane    |  Add event to database, QR scanner, location function     |  Finished scanning qr code for check in  |
 
 ### Mar-14 - Mar-21
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
@@ -28,7 +28,7 @@
 |  Damon   |  US 01.06.01 (fix), Update UML | US 01.06.01 | Working on uploading and removing images for profiles and events |
 |  Bennet  |  US 01.10.01 | US 01.10.01| Finish Test Cases |
 |  Tina    |  Showing the map (openstree api).            |  
-|  Zane    |  Geo location locking checkin               |  Geolocation functions and DB calls in place
+|  Zane    |  Geo location locking checkin to require attendees are nearby     |  Geolocation functions and DB calls in place
 
 ### Mar-21 - Mar-28
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |

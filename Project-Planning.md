@@ -28,7 +28,7 @@
 |  Damon   |  US 01.06.01 (fix), Update UML | US 01.06.01 | Working on uploading and removing images for profiles and events |
 |  Bennet  |  US 01.10.01 | US 01.10.01| Finish Test Cases |
 |  Tina    |  Showing the map (openstree api).            |  
-|  Zane    |  Geo location locking checkin
+|  Zane    |  Geo location locking checkin               |  Geolocation functions and DB calls in place
 
 ### Mar-21 - Mar-28
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
@@ -48,7 +48,7 @@
 |  Damon   | US 02.02.01, US, 01.04.01 | US 02.02.01, US 01.04.01 | Done user stories and will do UML and CRC
 |  Bennet  | US 01.02.01 and tests | US 01.02.01 | Add tests for methods |
 |  Tina    |
-|  Zane    |  
+|  Zane    |  Add way to set event location using map, show checkins on map, finish geolocation | All features done
 
 ### Apr-4 - Apr-8 FINAL WEEK
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
@@ -58,4 +58,4 @@
 |  Damon   | UML, CRC, bug test (if time permits) | UML, CRC | 
 |  Bennet  | Add test cases | | |
 |  Tina    |
-|  Zane    |  
+|  Zane    |  Finalize geolocation and cleanup + docs if time permits | Finalized geolocation, lots of misc bug fixing, added promo QR functionality (missed somehow)

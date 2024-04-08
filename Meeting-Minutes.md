@@ -108,33 +108,34 @@ Coding:
 - API’s (qr code and maps)
 
 ## Feb 29 2024:
-Sprint: arbitrary time set up to check whether deadlines are met (meeting up some time) 
+- Sprint: arbitrary time set up to check whether deadlines are met (meeting up some time) 
 eg) sprint 1, sprint 2, etc.
-Keep an eye on the discussion forum 
-Instructor explains in the discussion form -> expect to follow what the instructor clarifies
-Neel mark about the general view instead of the specifics
-Make sure to stay on top of everything
-Individual marks will not be included other than in the peer review feedback
-For the half-way checkpoint, get as much as you can done -> don’t leave it all the way to the final 
-Make sure user stories are working properties. Think all of it through (error handling)
-User stories are often tied together
-Make sure classes are properly working by halfway checkpoint
-Test cases quality: not too big of the requirement for part 3 (think of edge cases)
-In a function (a>b), include all the three cases (less, greater, and equal)
-Don’t need them for opening the application
+- Keep an eye on the discussion forum 
+- Instructor explains in the discussion form -> expect to follow what the instructor clarifies
+- Neel mark about the general view instead of the specifics
+- Make sure to stay on top of everything
+- Individual marks will not be included other than in the peer review feedback
+- For the half-way checkpoint, get as much as you can done -> don’t leave it all the way to the final 
+- Make sure user stories are working properties. Think all of it through (error handling)
+- User stories are often tied together
+- Make sure classes are properly working by halfway checkpoint
+- Test cases quality: not too big of the requirement for part 3 (think of edge cases)
+- In a function (a>b), include all the three cases (less, greater, and equal)
+- Don’t need them for opening the application
+
 How to verify:
-Has Component method
+- Has Component method
 Testing for different branches: 
-Big functions: merge
-Check the main branch to see whether it works 
-Check together if two people working on two components that interact together
-Github workflows make life easier. Runs tests and ensures the app is running correctly	
-Update the backlog before the deadline
-New story boards (make sure we have them)
-Focus on coding more than planning
-Better for learn new materials
-Can always update 
-Having a bug is better than having code
+- Big functions: merge
+- Check the main branch to see whether it works 
+- Check together if two people working on two components that interact together
+- Github workflows make life easier. Runs tests and ensures the app is running correctly	
+- Update the backlog before the deadline
+- New story boards (make sure we have them)
+- Focus on coding more than planning
+- Better for learn new materials
+- Can always update 
+- Having a bug is better than having code
 
 ## March 7 2024:
 Mark the database as done

@@ -54,7 +54,7 @@
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
 |  Brian   |
-|  Connor  | more tests, diagrams
+|  Connor  | more tests, diagrams | finished my tests and updated storyboard and mockup diagrams
 |  Damon   |
 |  Bennet  |
 |  Tina    |

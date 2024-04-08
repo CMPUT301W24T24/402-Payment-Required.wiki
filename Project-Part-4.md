@@ -18,7 +18,7 @@ Project Part 4
 ![Storyboard](https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99107346/0a35ab9b-c806-4f1b-9163-5dbee3c7ee26)
 
 ## UML
-<img width="16384" alt="projectumldiagram" src="https://github.com/CMPUT301W24T24/402-Payment-Required/assets/118462413/cad2009a-39d7-4c7a-97c0-7f0d47c67de2">
+
 
 
 ## CRC Cards

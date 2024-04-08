@@ -19,7 +19,7 @@ Project Part 4
 
 ## UML
 
-<img width="16384" alt="Project UML Diagram" src="https://github.com/CMPUT301W24T24/402-Payment-Required/assets/99107346/9968cb3f-3ea8-4515-807f-8079840da466">
+
 
 ## CRC Cards
 | Name  | Responsibilities  | Collaborators |

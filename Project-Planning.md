@@ -36,7 +36,7 @@
 |  Brian   |  Admin browse image, delete image
 |  Connor  |  fix bug with notifications, create test cases | fixed bug with notifications & bug with milestone reaching
 |  Damon   | US 02.02.01 (fix), US 01.04.01, US 02.02.02 | US 02.02.02 | Need to fix profile picture compression
-|  Bennet  | US 01.09.01 and US 01.02.01 | | |
+|  Bennet  | US 01.09.01 and US 01.02.01 | US 01.09.01 | still have to finish US 01.02.01 |
 |  Tina    | Admin browse profiles, delete profile |
 |  Zane    |  
 
@@ -46,7 +46,7 @@
 |  Brian   |
 |  Connor  | Test cases | some tests
 |  Damon   | US 02.02.01, US, 01.04.01 | US 02.02.01, US 01.04.01 | Done user stories and will do UML and CRC
-|  Bennet  |
+|  Bennet  | US 01.02.01 and tests | US 01.02.01 | Add tests for methods |
 |  Tina    |
 |  Zane    |  
 
@@ -56,6 +56,6 @@
 |  Brian   |
 |  Connor  | more tests, diagrams | finished my tests and updated storyboard and mockup diagrams
 |  Damon   | UML, CRC, bug test (if time permits) | UML, CRC | 
-|  Bennet  |
+|  Bennet  | Add test cases | | |
 |  Tina    |
 |  Zane    |  

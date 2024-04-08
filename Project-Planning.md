@@ -33,7 +33,7 @@
 ### Mar-21 - Mar-28
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
-|  Brian   |  Admin browse image, delete image
+|  Brian   |  Admin browse image, delete image | Both, update all events |
 |  Connor  |  fix bug with notifications, create test cases | fixed bug with notifications & bug with milestone reaching
 |  Damon   | US 02.02.01 (fix), US 01.04.01, US 02.02.02 | US 02.02.02 | Need to fix profile picture compression
 |  Bennet  | US 01.09.01 and US 01.02.01 | US 01.09.01 | still have to finish US 01.02.01 |
@@ -43,7 +43,7 @@
 ### Mar-28 - Apr-4
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
-|  Brian   |
+|  Brian   | Fixing scaling problem, reuse QR code | all are finished 
 |  Connor  | Test cases | some tests
 |  Damon   | US 02.02.01, US, 01.04.01 | US 02.02.01, US 01.04.01 | Done user stories and will do UML and CRC
 |  Bennet  | US 01.02.01 and tests | US 01.02.01 | Add tests for methods |
@@ -53,7 +53,7 @@
 ### Apr-4 - Apr-8 FINAL WEEK
 |  Name    |  Plan to do                                   |  What's Finished                         |  Review            |
 |----------|-----------------------------------------------|------------------------------------------|--------------------|
-|  Brian   |
+|  Brian   | Bug fixing | Tons of Bug fixing, view profile for check in and attendee list
 |  Connor  | more tests, diagrams | finished my tests and updated storyboard and mockup diagrams
 |  Damon   | UML, CRC, bug test (if time permits) | UML, CRC | 
 |  Bennet  | Add test cases | | |

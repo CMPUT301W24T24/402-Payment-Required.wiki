@@ -37,7 +37,7 @@
 |  Connor  |  fix bug with notifications, create test cases | fixed bug with notifications & bug with milestone reaching
 |  Damon   | US 02.02.01 (fix), US 01.04.01, US 02.02.02 | US 02.02.02 | Need to fix profile picture compression
 |  Bennet  | US 01.09.01 and US 01.02.01 | US 01.09.01 | still have to finish US 01.02.01 |
-|  Tina    | Admin browse profiles, delete profile |
+|  Tina    | Admin browse profiles, delete profile | Finish admin all profiles | 
 |  Zane    | Finishing geolocation and starting mapping with OSM | Ended up taking over OSM entirely from tina, finished and tested all base functions of geolocation, but still missing location setting in events to finish.
 
 ### Mar-28 - Apr-4
@@ -47,7 +47,7 @@
 |  Connor  | Test cases | some tests
 |  Damon   | US 02.02.01, US, 01.04.01 | US 02.02.01, US 01.04.01 | Done user stories and will do UML and CRC
 |  Bennet  | US 01.02.01 and tests | US 01.02.01 | Add tests for methods |
-|  Tina    |
+|  Tina    | Create unit tests and fix bug for adminAllProfiles| Finished 50% of unit tests | 
 |  Zane    |  Add way to set event location using map, show checkins on map, finish geolocation | All features done
 
 ### Apr-4 - Apr-8 FINAL WEEK
@@ -57,5 +57,5 @@
 |  Connor  | more tests, diagrams | finished my tests and updated storyboard and mockup diagrams
 |  Damon   | UML, CRC, bug test (if time permits) | UML, CRC | 
 |  Bennet  | Add test cases | | |
-|  Tina    |
+|  Tina    | Add UI test cases for admin| UI test cases for admin, brushed up the unit tests| 
 |  Zane    |  Finalize geolocation and cleanup + docs if time permits | Finalized geolocation, lots of misc bug fixing, added promo QR functionality (missed somehow)

@@ -148,3 +148,59 @@ To get a picture: add a functionality to upload a picture
 Implement the Git hub work flow
 Write down the weekly sprint 
 
+## March 14 2024:
+The big tests are too general
+Go to this page and check 
+Break it down 
+The UML is not accurate -> not updated with increment
+Sending a notification -> it doesn’t go back.
+Either close the notification or …
+Export the QR code is supposed to happen 
+Meeting at 5 o’clock sharp!!!!
+What did we work on?
+What are we working on?
+What are we going to work on?
+
+## March 21 2024
+Creating a white list vs black list
+Don't worry about UML until checkpoint
+
+## March 28 2024
+Continuous integration 
+Image may work better stored as a string in Firebase
+We do not need to rotate the phone
+By this next week thursday all user stories should be done
+Follow up on using zip codes for geo-location
+2-3 user stories to have done by next week
+4 min max presentation (general overview)
+Use page presenter to present phone
+Use HDMI from laptop emulator (have a proper adapter)
+Try having both available for failsafe 
+4 min setup
+3 min for Q and A
+Have audioless video in the case of technical failure
+Have a week left
+Test how we want to present
+
+## April 4 2024
+You can revert pull requests using version control
+Pull request should not be open for more than a couple days
+Review the files if you are going to accept a pull request
+There should not be any open pull requests
+Should come on time. All team members stay all three minutes
+Show the app according to the scenarios rather than being too technical
+Finish everything by Sunday
+Sunday should be reserved for creating documents
+Update the CRC cards, UML, and javadocs
+CRC cards can be done last among the three 
+Presentation is part of the grades
+Have the backup video
+A minimum of two questions and can be usually three 
+One from the instructor
+One from the TA
+One from the audience
+Fix the pull request tonight 
+Split the big test case and into smaller tests
+Images should be stored in the profileTable 
+Delete the actual images 
+

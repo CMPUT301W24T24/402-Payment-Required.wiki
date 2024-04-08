@@ -100,6 +100,7 @@ Project Part 3
 | AllImagesViewModel  | Works with Fragment  | AllImagesFragment  |
 | Name  | Responsibilities  | Collaborators |
 
+| Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | CreateNotificationsFragment  | Navigated to from EditEvent  | EditEventFragment  |
 |   | Works with Viewmodel  | CreateNotificationsViewModel  |
@@ -122,6 +123,7 @@ Project Part 3
 | AttendeesSignedUpViewModel  | Works with Fragment  | AttendeesSignedUpFragment  |
 |   |  | User  |
 
+| Name  | Responsibilities  | Collaborators |
 |---|---|---|
 | AttendeesCheckedInFragment  | Navigated to from EditEvent  | EditEventFragment  |
 |   | Works with Viewmodel  | AttendeesCheckedInViewModel  |

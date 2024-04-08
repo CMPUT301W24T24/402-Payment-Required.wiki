@@ -10,6 +10,8 @@ We fixed the Codebase to be in sync with the UML. Unused classes were deleted fr
 
 ## Javadoc
 
+https://github.com/CMPUT301W24T24/402-Payment-Required/blob/main/doc/index.html
+
 ## Backlog
 
 Found in "Issues" tab and project board

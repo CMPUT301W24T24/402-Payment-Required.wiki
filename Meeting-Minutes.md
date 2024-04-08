@@ -138,28 +138,30 @@ Testing for different branches:
 - Having a bug is better than having code
 
 ## March 7 2024:
-Mark the database as done
-Can push admin responsibilities to the back (full checkpoint)
-Unit testing and UI testing 
-Explored event:
-Break down into the subtasks
-Profile picture:
-Convert image to a long string (Bit-64) -> has been done for the image storage in Firestore
-To get a picture: add a functionality to upload a picture
-Implement the Git hub work flow
-Write down the weekly sprint 
+- Mark the database as done
+- Can push admin responsibilities to the back (full checkpoint)
+- Unit testing and UI testing 
+- Explored event:
+- Break down into the subtasks
+- Profile picture:
+ Convert image to a long string (Bit-64) -> has been done for the image storage in Firestore
+ To get a picture: add a functionality to upload a picture
+ Implement the Git hub work flow
+- Write down the weekly sprint 
 
 ## March 14 2024:
-The big tests are too general
-Go to this page and check 
-Break it down 
-The UML is not accurate -> not updated with increment
-Sending a notification -> it doesn’t go back.
-Either close the notification or …
-Export the QR code is supposed to happen 
-Meeting at 5 o’clock sharp!!!!
+- The big tests are too general
+- Go to this page and check 
+- Break it down 
+- The UML is not accurate -> not updated with increment
+- Sending a notification -> it doesn’t go back.
+- Either close the notification or …
+- Export the QR code is supposed to happen 
+- Meeting at 5 o’clock sharp!!!!
 What did we work on?
+
 What are we working on?
+
 What are we going to work on?
 
 ## March 21 2024

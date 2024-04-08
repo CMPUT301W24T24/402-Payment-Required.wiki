@@ -6,6 +6,8 @@ Project Part 4
 
 ## Backlog
 
+Found in "Issues" tab
+
 ## Sprint Planning + Review
 [Weekly Sprint](https://github.com/CMPUT301W24T24/402-Payment-Required/wiki/Project-Planning#weekly-sprint)
 
